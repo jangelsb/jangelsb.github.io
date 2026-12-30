@@ -1,0 +1,11 @@
+<a class="card" href="{{ include.app.launch | default: include.app.url }}"
+   style="--accent: {{ include.app.accent | default: '#48d6c3' }}"
+   data-platforms="{{ include.app.platforms | join: '|' | escape }}">
+  {% include icon.html app=include.app %}
+  <h3>{{ include.app.title | escape }}</h3>
+  <p>{{ include.app.description | escape }}</p>
+  <div class="meta">
+    <span>{{ include.app.platforms | join: ' · ' | escape }}</span>
+    <strong>{% if include.app.launch %}Open app ↗{% else %}Explore →{% endif %}</strong>
+  </div>
+</a>

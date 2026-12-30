@@ -6,6 +6,7 @@ platforms: [iPhone, iPad, Mac]
 accent: "#48d6c3"
 order: 1
 featured: true
+hero_phones: true
 downloads:
   - label: Get for iPhone & iPad
     url: https://apps.apple.com/us/app/review-todo-list-planner/id6755032328
