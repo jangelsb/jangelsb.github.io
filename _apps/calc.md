@@ -24,6 +24,8 @@ screenshots:
   - { file: 6.webp, alt: Copying a previous expression }
 ---
 
+<span id="features-include"></span>
+
 ## Fix one number without starting over
 
 Move the cursor anywhere in a multiline expression. Syntax highlighting makes it easier to follow each step, and the answer updates as you type.
@@ -31,3 +33,7 @@ Move the cursor anywhere in a multiline expression. Syntax highlighting makes it
 ## Pick up where you left off
 
 Save expressions with context, copy a past calculation or revisit your full history. Use the one-handed keypad on iPhone or work alongside another app on iPad with a keyboard and mouse.
+
+## Accolades
+
+“A pleasure to use” — Moms around the globe

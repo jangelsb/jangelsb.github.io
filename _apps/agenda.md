@@ -32,7 +32,9 @@ View tasks and events side by side or in a single timeline. See how long you hav
 
 Type a date in English and press Return with the cursor on the highlighted date. Add details in Markdown, drag tasks to reschedule them, or swipe left and down to select several at once. You can always open a task in Apple Reminders.
 
-**Keyboard Shortcuts**
+<details markdown="1">
+<summary>Keyboard shortcuts</summary>
+
 * ↑ / ↓ to navigate
 * ← / → / ⏎ to collapse sections
 * ⏎ to open items
@@ -45,3 +47,5 @@ Type a date in English and press Return with the cursor on the highlighted date.
 * shift ↑ / ↓ to select the item above or below
 * [delete] when selected or focused to delete
 * ⌘ + n to create a new item
+
+</details>

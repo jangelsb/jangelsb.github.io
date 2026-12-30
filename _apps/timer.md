@@ -19,6 +19,8 @@ screenshots:
   - { file: 6.webp, alt: Timer widget on the Home Screen }
 ---
 
+<span id="features-include"></span>
+
 ## Keep several timers going
 
 Name your timers, adjust them with a swipe and save your favorites. Check the time between timers or look back through your full history.

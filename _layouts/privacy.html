@@ -1,7 +1,9 @@
 ---
 layout: default
 ---
+{% assign product = site.apps | where: 'slug', page.app | first %}
 <article class="prose">
-  <h1><a href="/{{ page.app }}">{{ page.title | escape }}</a></h1>
+  <a href="{{ product.url }}">← {{ product.title | escape }}</a>
+  <h1 id="privacy-policy">Privacy policy</h1>
   {{ content }}
 </article>

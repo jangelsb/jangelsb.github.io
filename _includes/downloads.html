@@ -3,6 +3,6 @@
     <a class="button" href="{{ include.app.launch }}">Open app ↗</a>
   {% endif %}
   {% for link in include.app.downloads %}
-    <a class="button" href="{{ link.url | escape }}">{{ link.label | escape }} ↗</a>
+    <a class="button" href="{{ link.url | escape }}">{{ link.label | escape }}&nbsp;↗</a>
   {% endfor %}
 </div>

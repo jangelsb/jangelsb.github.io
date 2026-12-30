@@ -2,19 +2,54 @@
 layout: default
 ---
 <article style="--accent: {{ page.accent | default: '#48d6c3' }}">
-  {% include icon.html app=page %}
-  <h1>{{ page.title | escape }}</h1>
-  <p>{{ page.description | escape }}</p>
-  {% include downloads.html app=page %}
+  {% include hero.html app=page %}
+
   {% for video in page.videos %}
-    {% include youtube.html video=video %}
+    <section class="demo">
+      <h2>{{ video.label | escape }}</h2>
+      {% include youtube.html video=video %}
+    </section>
   {% endfor %}
+
+  {% if page.screenshots.size > 0 %}
+    {% assign folder = page.image | split: '/' | pop | join: '/' %}
+    <div class="gallery" role="region" aria-label="App screenshots" tabindex="0">
+      {% for shot in page.screenshots %}
+        <a href="{{ folder }}/{{ shot.file }}">
+          <img loading="lazy" src="{{ folder }}/{{ shot.file }}" alt="{{ shot.alt | escape }}">
+        </a>
+      {% endfor %}
+    </div>
+  {% endif %}
+
   <div class="prose">
     {{ content }}
-    <h2>Support</h2>
-    <a href="mailto:{{ site.email }}?subject={{ page.title | url_encode }}">Email Josh</a>
-    {% if page.privacy %}<a href="{{ page.privacy }}">Privacy policy</a>{% endif %}
-    {% for link in page.links %}<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endfor %}
+    {% if page.downloads.size > 0 %}
+      {% include downloads.html app=page %}
+    {% endif %}
+    <h2 id="support">Support</h2>
+    <div class="actions">
+      <a href="mailto:{{ site.email }}?subject={{ page.title | url_encode }}">Email Josh</a>
+      {% if page.privacy %}<a href="{{ page.privacy }}">Privacy policy</a>{% endif %}
+      {% for link in page.links %}
+        <a href="{{ link.url | escape }}">{{ link.label | escape }}</a>
+      {% endfor %}
+    </div>
   </div>
 </article>
+
 {% if site.data.bundle.apps contains page.slug %}{% include bundle.html %}{% endif %}
+<section class="related">
+  <h2>More apps by Josh</h2>
+  <div class="grid">
+    {% if page.related %}
+      {% for name in page.related %}
+        {% assign match = site.apps | where: 'slug', name | first %}
+        {% if match %}{% include card.html app=match %}{% endif %}
+      {% endfor %}
+    {% else %}
+      {% assign others = site.apps | where_exp: 'app', 'app.slug != page.slug' | sort: 'order' %}
+      {% for other in others limit:3 %}{% include card.html app=other %}{% endfor %}
+    {% endif %}
+  </div>
+</section>
