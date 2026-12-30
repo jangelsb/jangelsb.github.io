@@ -1,0 +1,33 @@
+name: Gumroad newsletter drafts
+
+on:
+  push:
+    branches: [gumroad-draft-check-20261230150538]
+    paths: ['_posts/*.md']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gumroad-drafts
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    if: github.ref == 'refs/heads/gumroad-draft-check-20261230150538'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Create opted-in drafts
+        env:
+          GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+          POST_FILE: 2026-01-01-gumroad-draft-check.md
+        run: ruby .github/scripts/gumroad.rb --create-drafts
+      - name: Verify saved draft is neither published nor scheduled
+        env:
+          GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+        run: ruby .github/scripts/verify.rb
