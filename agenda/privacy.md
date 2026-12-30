@@ -1,7 +1,7 @@
 ---
 layout: subscreen_default
 theme: gray
-title: re:view
+title: review³
 description: An elegant and powerful agenda app powered by Apple Reminders
 appiconpath: /assets/images/source/agenda/appicon.webp
 effective_date: 2025-11-15

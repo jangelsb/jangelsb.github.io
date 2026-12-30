@@ -1,13 +1,13 @@
 ---
-layout: app_page_testflight # before -> app_page
+layout: app_page
 theme: gray
-title: re:view
+title: review³
 description: A beautiful and powerful agenda app powered by Apple Reminders and Calendars
 appiconpath: assets/images/source/agenda/appicon.webp
-# appstorelink: https://apps.apple.com/us/app/re-view-reminders-events/id6755032328
-appstorelink: https://testflight.apple.com/join/7WqDJKum
+appstorelink: https://apps.apple.com/us/app/review-todo-list-planner/id6755032328
 ---
 
+[Get review³ for Mac](https://apps.apple.com/us/app/review-todo-list-planner/id6757779990) · [Join TestFlight](https://testflight.apple.com/join/7WqDJKum)
 
 |      |     |     |     |
 | --------|---------|-------|-------|
@@ -50,9 +50,11 @@ The goal of this app is not to replace your Calendar or Reminders app but to enh
 * ⌘ + n to create a new item
 
 
+[Get review³ and re:timer together](https://apps.apple.com/us/app-bundle/reminder-powered-bundle/id1895499848)
+
 ## Support
-- [Privacy Policy](https://jangelsb.github.io/timer/privacy)
-- <a href="mailto:nextcalc.feedback@gmail@@com?subject=re:view Website"
+- [Privacy Policy](/agenda/privacy)
+- <a href="mailto:nextcalc.feedback@gmail@@com?subject=review³ Website"
    onmouseover="this.href=this.href.replace('@@','.')">
    Support Email
 </a>

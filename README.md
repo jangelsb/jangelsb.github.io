@@ -1,8 +1,8 @@
 # Portfolio
 
-| next.calc      | re:timer    | re:view (NEW)  | m.d.s. 2.0 (NEW)  |
+| next.calc      | re:timer    | review³ (NEW)  | m.d.s. 2.0 (NEW)  |
 | --------|---------|-------|-------|
-| [![](assets/images/source/nextcalc/appicon.webp)](https://jangelsb.github.io/calc)  | [![](assets/images/source/retimer/appicon.webp)](https://jangelsb.github.io/timer)    | [![](assets/images/source/agenda/appicon.webp)](https://jangelsb.github.io/agenda)    | [![](assets/images/source/mds/appicon.webp)](https://jangelsb.github.io/mds)    |
+| [![](assets/images/source/nextcalc/appicon.webp)](/calc)  | [![](assets/images/source/retimer/appicon.webp)](/timer)    | [![](assets/images/source/agenda/appicon.webp)](/agenda)    | [![](assets/images/source/mds/appicon.webp)](/mds)    |
 
 
 ## BetterTouchTools Presets

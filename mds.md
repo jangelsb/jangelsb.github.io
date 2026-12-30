@@ -7,6 +7,8 @@ gumroadlink: https://jangelsb.gumroad.com/l/liknbj
 appiconpath: assets/images/source/mds/appicon.webp
 ---
 
+[Try it free for 30 days or buy a license]({{ page.gumroadlink }})
+
 {% include youtube.html id="qW9lVXVLDR8" %}
 
 ## Idea
@@ -80,7 +82,7 @@ Thank you so much for checking out my app. I hope you have a wonderful day and G
 
 ## Support
 - [Change Log](https://sparkle.mds.jangelsb.dev/changelog.html)
-- [Privacy Policy](https://jangelsb.github.io/mds/privacy)
+- [Privacy Policy](/mds/privacy)
 - <a href="mailto:nextcalc.feedback@gmail@@com?subject=MDS Website"
    onmouseover="this.href=this.href.replace('@@','.')">
    Support Email

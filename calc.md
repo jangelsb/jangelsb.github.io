@@ -40,7 +40,7 @@ appiconpath: assets/images/source/nextcalc/appicon.webp
 - "A pleasure to use" - Moms around the globe 
 
 ## Support
-- [Privacy Policy](https://jangelsb.github.io/calc/privacy)
+- [Privacy Policy](/calc/privacy)
 - [Feature Requests](https://github.com/jangelsb/next.calc-issues/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement+sort%3Areactions-%2B1-desc)
 - [Known Bugs](https://github.com/jangelsb/next.calc-issues/issues?q=is%3Aopen+is%3Aissue+label%3Abug+sort%3Areactions-%2B1-desc)
 - <a href="mailto:nextcalc.feedback@gmail@@com?subject=next.calc Website"

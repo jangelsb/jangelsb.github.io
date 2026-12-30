@@ -33,8 +33,10 @@ Coming soon
 Inspired by the amazing [Gestimer](https://maddin.io/gestimer/) app on macOS.
 
 
+[Get review³ and re:timer together](https://apps.apple.com/us/app-bundle/reminder-powered-bundle/id1895499848)
+
 ## Support
-- [Privacy Policy](https://jangelsb.github.io/timer/privacy)
+- [Privacy Policy](/timer/privacy)
 - <a href="mailto:nextcalc.feedback@gmail@@com?subject=re:timer Website"
    onmouseover="this.href=this.href.replace('@@','.')">
    Support Email
