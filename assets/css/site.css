@@ -196,7 +196,7 @@ button[aria-pressed=true] { background: var(--ink); color: var(--bg); }
 .demo:only-of-type { grid-column: 1 / -1; }
 .demo h2 { margin-bottom: 1rem; font-size: 1.65rem; }
 .demos a { grid-column: 1 / -1; justify-self: center; color: var(--link); font-weight: 600; }
-.demo iframe { width: 100%; aspect-ratio: 16/9; border: 0; display: block; border-radius: 18px; background: #111; }
+.youtube { width: 100%; aspect-ratio: 16/9; border: 0; display: block; border-radius: 18px; background: #111; }
 .gallery {
   display: flex;
   gap: 1rem;
@@ -226,3 +226,16 @@ button[aria-pressed=true] { background: var(--ink); color: var(--bg); }
 #faq details { margin-top: .6rem; border: 1px solid var(--line); }
 #faq summary::marker { color: var(--link); }
 #faq p:last-child { margin-bottom: 0; }
+
+/* Blog */
+.journal { max-width: 48rem; margin: clamp(2rem, 7vw, 6rem) auto; }
+.journal p { margin: 1rem 0; font-size: 1.12rem; }
+.journal .actions { margin: 1.5rem 0 3rem; }
+.entry { padding-block: 2rem; border-top: 1px solid var(--line); }
+.entry h2 { margin-top: .6rem; }
+.byline { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+time { font-size: .95rem; color: var(--muted); }
+.post h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); margin: 1.25rem 0 2rem; }
+.post img { max-width: 100%; height: auto; }
+.post pre { overflow: auto; }
+.post .youtube { margin-block: 2rem; }

@@ -1,2 +1,2 @@
-<iframe loading="lazy" title="{{ include.video.label | escape }}"
-  src="https://www.youtube-nocookie.com/embed/{{ include.video.id }}" allowfullscreen></iframe>
+<iframe class="youtube" loading="lazy" title="{{ include.title | default: 'YouTube video' | escape }}"
+  src="https://www.youtube-nocookie.com/embed/{{ include.id | escape }}" allowfullscreen></iframe>

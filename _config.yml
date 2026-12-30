@@ -22,3 +22,10 @@ defaults:
       seo:
         type: SoftwareApplication
       order: 100
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:title/
+newsletter_url: https://forms.gle/ZxvjMGiSwkbU3mtf8

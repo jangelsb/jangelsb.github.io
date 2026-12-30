@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<article class="prose post">
+  <div class="byline">
+    <a href="/blog/">← Blog</a>
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+  </div>
+  <h1>{{ page.title | escape }}</h1>
+  {{ content }}
+  <div class="actions">
+    <a class="button" href="{{ site.newsletter_url }}">Join the newsletter</a>
+    <a href="/blog/">More posts</a>
+  </div>
+</article>
+{% assign products = site.apps | where_exp: 'app', 'app.unlisted != true' %}
+{% assign mentioned = products | where_exp: 'app', 'page.apps contains app.slug' %}
+{% if mentioned.size > 0 %}
+  <section class="related">
+    <h2>Apps in this post</h2>
+    <div class="grid">
+      {% for app in mentioned %}{% include card.html app=app %}{% endfor %}
+    </div>
+  </section>
+{% endif %}

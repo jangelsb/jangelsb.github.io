@@ -150,3 +150,45 @@ For another app, create `_data/faqs/<app filename without .md>.yml`. No template
 ```
 
 Link directly to the section with `/agenda#faq` or `/mds#faq`.
+
+## Publish a Markdown blog post
+
+Copy [the starter post](_posts/2026-12-30-planning-between-meetings.md) to
+`_posts/YYYY-MM-DD-short-title.md`. Use the publication date and a unique filename.
+The filename sets the URL (`/blog/short-title/`). Keep it stable after publishing.
+
+```markdown
+---
+title: "Switching a keyboard between two Macs"
+description: A quick demo of sharing one keyboard between a work and personal Mac.
+apps: [mds]
+---
+
+Here's how I set up [Magic Device Switch](/mds).
+
+{% include youtube.html id="qW9lVXVLDR8" title="Magic Device Switch demo" %}
+
+[Watch on YouTube](https://www.youtube.com/watch?v=qW9lVXVLDR8)
+```
+
+- Use `apps: [agenda, timer]` to generate product cards and link back from those
+  apps’ pages. Use filenames without extensions. Omit `apps` for general posts.
+  Unlisted apps are omitted from automatic cards. Check manual links separately.
+- Repeat the YouTube include on its own line for each embed. A normal Markdown
+  link works too. Write a useful `description` for the blog index and RSS preview.
+- Preview at [localhost:4000/blog/](http://localhost:4000/blog/). To draft locally,
+  use `_drafts/short-title.md` and `bundle exec jekyll serve --drafts`. Move the
+  finished draft to `_posts/` with a date. A public repository exposes draft files.
+- Publish through the same GitHub Pages workflow as the apps. The blog index,
+  sitemap, linked app pages and RSS feed update when Jekyll rebuilds.
+
+## Newsletter
+
+`newsletter_url` in [the site config](_config.yml) controls all signup links.
+It currently opens the existing Google Form. Restart Jekyll after editing the config.
+
+After deployment, connect `https://jangelsb.dev/feed.xml` to an RSS-to-email service.
+The feed includes the latest 20 post titles, dates, summaries and links. Keep the
+post URL in the email template so readers can watch videos and find the apps.
+Start in draft mode and review recipients before sending. Publishing this site
+alone does not send email. Keep subscriber addresses and credentials out of Git.

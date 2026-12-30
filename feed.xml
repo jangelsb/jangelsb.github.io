@@ -1,0 +1,23 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.title | xml_escape }} — Blog</title>
+    <link>{{ '/blog/' | absolute_url }}</link>
+    <atom:link href="{{ '/feed.xml' | absolute_url }}" rel="self" type="application/rss+xml"/>
+    <description>App walkthroughs, release notes and tips from {{ site.title | xml_escape }}.</description>
+    <language>en</language>
+    {% for post in site.posts limit:20 %}
+      {% assign url = post.url | absolute_url | xml_escape %}
+      <item>
+        <title>{{ post.title | xml_escape }}</title>
+        <link>{{ url }}</link>
+        <guid isPermaLink="true">{{ url }}</guid>
+        <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+        <description>{{ post.description | default: post.excerpt | strip_html | xml_escape }}</description>
+      </item>
+    {% endfor %}
+  </channel>
+</rss>
