@@ -1,0 +1,5 @@
+{% if include.app.image %}
+  <img class="icon" src="{{ include.app.image }}" alt="">
+{% else %}
+  <span class="icon" aria-hidden="true">{{ include.app.symbol | default: include.app.title | truncate: 2, '' | escape }}</span>
+{% endif %}

@@ -1,4 +1,4 @@
 ---
 layout: redirect
-location: https://jangelsb.github.io/calc/privacy
+location: /calc/privacy
 ---

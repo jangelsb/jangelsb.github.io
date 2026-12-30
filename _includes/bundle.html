@@ -1,0 +1,11 @@
+{% assign bundle = site.data.bundle %}
+<aside class="bundle">
+  <div class="pair">
+    {% for name in bundle.apps %}
+      {% assign member = site.apps | where: 'slug', name | first %}
+      {% include icon.html app=member %}
+    {% endfor %}
+  </div>
+  <div><h2>{{ bundle.title }}</h2><p>{{ bundle.description }}</p></div>
+  <a class="button" href="{{ bundle.url }}">View bundle ↗</a>
+</aside>

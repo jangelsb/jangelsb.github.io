@@ -1,0 +1,10 @@
+source "https://rubygems.org"
+
+gem "jekyll", "~> 3.10.0"
+gem "jekyll-seo-tag", "~> 2.9"
+gem "kramdown-parser-gfm"
+gem "webrick"
+gem "base64"
+gem "csv"
+gem "logger"
+gem "ostruct"

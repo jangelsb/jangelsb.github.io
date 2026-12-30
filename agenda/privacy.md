@@ -1,5 +1,6 @@
 ---
-layout: subscreen_default
+layout: privacy
+app: agenda
 theme: gray
 title: review³
 description: An elegant and powerful agenda app powered by Apple Reminders
@@ -26,7 +27,4 @@ This policy is effective as of **{{page.effective_date}}**.
 
 ## Contact Us
 
-If you have any questions or suggestions about this Privacy Policy, do not hesitate to contact me <a href="mailto:{{page.email}}?subject={{page.title}} Website"
-   onmouseover="this.href=this.href.replace('@@@','.')">
-   via email.
-</a>
+If you have any questions or suggestions about this Privacy Policy, do not hesitate to contact me [via email](mailto:{{ site.email }}).

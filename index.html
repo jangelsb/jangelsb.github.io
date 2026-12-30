@@ -1,0 +1,14 @@
+---
+layout: default
+title: Apps
+---
+<h1 id="apps">Apps</h1>
+{% assign apps = site.apps | sort: 'order' %}
+{% for app in apps %}
+  <a href="{{ app.launch | default: app.url }}">{% include icon.html app=app %}{{ app.title }}</a>
+{% endfor %}
+{% include bundle.html %}
+<section id="projects">
+  {% capture projects %}{% include projects.md %}{% endcapture %}
+  {{ projects | markdownify }}
+</section>

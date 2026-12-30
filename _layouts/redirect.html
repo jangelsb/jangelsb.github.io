@@ -1,11 +1,9 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
-  <head>
-  </head>
-  <body>
-  </body>
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Redirecting…</title>
+<link rel="canonical" href="{{ page.location | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ page.location }}">
+<a href="{{ page.location }}">Continue to {{ page.location }}</a>
+<script>location.replace({{ page.location | jsonify }} + location.search + location.hash)</script>
 </html>
-
-<script type="text/javascript">
-  window.location.replace("{{page.location}}");
-</script>

@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<article style="--accent: {{ page.accent | default: '#48d6c3' }}">
+  {% include icon.html app=page %}
+  <h1>{{ page.title | escape }}</h1>
+  <p>{{ page.description | escape }}</p>
+  {% include downloads.html app=page %}
+  {% for video in page.videos %}
+    {% include youtube.html video=video %}
+  {% endfor %}
+  <div class="prose">
+    {{ content }}
+    <h2>Support</h2>
+    <a href="mailto:{{ site.email }}?subject={{ page.title | url_encode }}">Email Josh</a>
+    {% if page.privacy %}<a href="{{ page.privacy }}">Privacy policy</a>{% endif %}
+    {% for link in page.links %}<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endfor %}
+  </div>
+</article>
+{% if site.data.bundle.apps contains page.slug %}{% include bundle.html %}{% endif %}

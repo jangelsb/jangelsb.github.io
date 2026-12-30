@@ -1,8 +1,24 @@
-theme: jekyll-theme-cayman
-defaults: # defaults that fit the criteria - ref: https://jekyllrb.com/docs/configuration/front-matter-defaults/
-  -
-    scope:
-      path: "" # an empty string here means all files in the project
+title: Josh Angelsberg
+description: Independent apps for iPhone, iPad, Mac and the web.
+url: https://jangelsb.dev
+email: nextcalc.feedback@gmail.com
+plugins:
+  - jekyll-seo-tag
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+collections:
+  apps:
+    output: true
+    permalink: /:name.html
+defaults:
+  - scope:
+      path: ""
+      type: apps
     values:
-      appiconpath: assets/images/source/jangelsb_profile_pic.webp
-      email: "nextcalc.feedback@gmail@@@com"
+      layout: app
+      seo:
+        type: SoftwareApplication
+      order: 100

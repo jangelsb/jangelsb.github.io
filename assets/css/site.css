@@ -1,0 +1,6 @@
+body { max-width: 1120px; margin: auto; padding: 0 5%; font: 1rem/1.55 system-ui, sans-serif; }
+header, footer, nav, .brand, .actions, .bundle { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+header, footer { justify-content: space-between; padding: 1.25rem 0; }
+.icon { width: 5rem; height: 5rem; }
+.prose { max-width: 44rem; margin: 3rem auto; }
+iframe { width: 100%; aspect-ratio: 16/9; border: 0; }

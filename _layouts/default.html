@@ -1,57 +1,22 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
-  <head>
-
-    {% if site.google_analytics %}
-      <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
-      <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', '{{ site.google_analytics }}');
-      </script>
-    {% endif %}
-    <meta charset="UTF-8">
-
-{% seo %}
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#000">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-
-    <!-- https://stackoverflow.com/a/49285900 -->
-    <link rel="shortcut icon" type="image/png" href="{{ page.appiconpath }}">
-
-    <script src="/assets/scripts/global.js"></script>
-    <script type="text/javascript">
-      var dict = {};
-      dict['theme'] = "{{page.theme}}";
-      MYLIBRARY.init(dict);
-    </script>
-
-  </head>
-  <body>
-    
-    <header class="page-header" role="banner">
-      <img src={{page.appiconpath}} width="200">
-      <h1 class="project-name">josh angelsberg</h1>
-      <h2 class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline }}</h2>
-      <h2> </h2>
-
-      <a id="coffee_clear" href="https://www.buymeacoffee.com/jangelsb">
-        <img alt="Buy me a coffee" src="assets/images/source/coffee_clear.webp" width=180>
-      </a>
-      <span>
-        <a class="banner_link" id="coffee_banner" href="https://www.buymeacoffee.com/jangelsb">
-          <img alt="Buy me a coffee" src="assets/images/source/coffee.webp" width=180>
-        </a>
-      </span>
-    </header>
-
-    <main id="content" class="main-content" role="main">
-      {{ content }}
-
-      <footer class="site-footer">
-      </footer>
-    </main>
-  </body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="icon" href="{{ page.image | default: '/assets/images/source/jangelsb_profile_pic.webp' }}">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="/"><img src="/assets/images/source/jangelsb_profile_pic.webp" width="38" height="38" alt="">Josh Angelsberg</a>
+    <nav><a href="/#apps">Apps</a><a href="/#projects">Projects</a><a href="mailto:{{ site.email }}">Support</a></nav>
+  </header>
+  <main>{{ content }}</main>
+  <footer>
+    <span>© {{ site.time | date: "%Y" }} Josh Angelsberg</span>
+    <a href="https://forms.gle/ZxvjMGiSwkbU3mtf8">Newsletter</a>
+    <a href="https://www.buymeacoffee.com/jangelsb">Buy me a coffee</a>
+  </footer>
+</body>
 </html>
