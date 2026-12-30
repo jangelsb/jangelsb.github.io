@@ -1,9 +1,9 @@
 ---
 title: review³
-search_title: Reminders, calendar and notes for iPhone, iPad and Mac
+search_title: Task manager and to-do app for Apple Reminders
 seo:
   name: review³
-description: See your reminders, calendar and notes together. Plan the week or focus on today.
+description: Plan your day with Apple Reminders, calendar events and notes in one place on iPhone, iPad and Mac.
 image: /assets/images/source/agenda/appicon.webp
 platforms: [iPhone, iPad, Mac]
 accent: "#48d6c3"
@@ -29,9 +29,12 @@ screenshots:
   - { file: 4.webp, alt: Monthly overview with busy days highlighted }
 ---
 
-## A clearer week
+## What’s the best Apple Reminders app for planning your week?
+{: #a-clearer-week}
 
-View tasks and events side by side or in a single timeline. See how long you have until the next event, then zoom out to explore your week or month.
+If you already keep your to-do list in Apple Reminders, review³ lets you plan around your calendar without moving your tasks. See reminders and events side by side or in one timeline.
+
+Check the countdown to your next meeting to see what fits before it starts. For longer tasks, zoom out to find time later in the week or month.
 
 ## Capture a task in seconds
 

@@ -1,9 +1,9 @@
 ---
 title: Magic Device Switch
-search_title: Switch a Magic Keyboard or Trackpad between Macs
+search_title: Share a Magic Keyboard or Magic Trackpad between Macs
 seo:
   name: Magic Device Switch
-description: Share a Magic Keyboard or Trackpad between Macs, even with different Apple IDs.
+description: Use one Magic Keyboard and Magic Trackpad with two Macs, even if they use different Apple IDs.
 image: /assets/images/source/mds/appicon.webp
 platforms: [Mac]
 accent: "#7fc4ff"
@@ -23,9 +23,14 @@ videos:
 
 <span id="idea"></span><span id="goal"></span><span id="how-to-set-up"></span>
 
-## One desk, two Macs
+## How to share a Magic Keyboard between two Macs
+{: #one-desk-two-macs}
 
-Install Magic Device Switch on each Mac and add the same devices to both. When you connect your MacBook to power or a monitor, tap the spacebar a few times to wake the other Mac.
+Install Magic Device Switch on each Mac and add your keyboard to both. When you connect your MacBook to power or a monitor, tap the spacebar a few times to wake the other Mac.
+
+## Can I share a Magic Trackpad between Macs too?
+
+Yes. Add the same Magic Trackpad to Magic Device Switch on both Macs. You can switch the trackpad on its own or move it along with your keyboard. Each device connects to one Mac at a time.
 
 ## How it works
 

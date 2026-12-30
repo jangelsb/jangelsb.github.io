@@ -1,6 +1,6 @@
 ---
 title: re:timer
-search_title: Synced timers for iPhone and iPad
+search_title: Multiple timers that sync across iPhone and iPad
 seo:
   name: re:timer
 description: Run multiple timers and keep them in sync across devices with Apple Reminders.
