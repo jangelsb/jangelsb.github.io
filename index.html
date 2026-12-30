@@ -2,7 +2,7 @@
 layout: default
 title: Apps for iPhone, iPad, Mac and the web
 ---
-{% assign apps = site.apps | sort: 'order' %}
+{% assign apps = site.apps | where_exp: 'app', 'app.unlisted != true' | sort: 'order' %}
 {% assign featured = apps | where: 'featured', true | first %}
 {% if featured %}{% include hero.html app=featured featured=true %}{% endif %}
 

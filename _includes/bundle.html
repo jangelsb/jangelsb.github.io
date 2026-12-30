@@ -1,11 +1,14 @@
 {% assign bundle = site.data.bundle %}
+{% assign members = site.apps | where_exp: 'app', 'bundle.apps contains app.slug' | where_exp: 'app', 'app.unlisted != true' %}
+{% if members.size == bundle.apps.size and members.size > 0 %}
 <aside class="bundle">
   <div class="pair">
     {% for name in bundle.apps %}
-      {% assign member = site.apps | where: 'slug', name | first %}
+      {% assign member = members | where: 'slug', name | first %}
       {% include icon.html app=member %}
     {% endfor %}
   </div>
   <div><h2>{{ bundle.title }}</h2><p>{{ bundle.description }}</p></div>
   <a class="button" href="{{ bundle.url }}">View bundle ↗</a>
 </aside>
+{% endif %}

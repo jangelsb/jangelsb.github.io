@@ -1,5 +1,8 @@
 ---
 title: review³
+search_title: Reminders, calendar and notes for iPhone, iPad and Mac
+seo:
+  name: review³
 description: See your reminders, calendar and notes together. Plan the week or focus on today.
 image: /assets/images/source/agenda/appicon.webp
 platforms: [iPhone, iPad, Mac]
@@ -12,9 +15,7 @@ downloads:
     url: https://apps.apple.com/us/app/review-todo-list-planner/id6755032328
   - label: Get for Mac
     url: https://apps.apple.com/us/app/review-todo-list-planner/id6757779990
-links:
-  - label: Join TestFlight
-    url: https://testflight.apple.com/join/7WqDJKum
+testflight: https://testflight.apple.com/join/7WqDJKum
 privacy: /agenda/privacy
 related: [timer, calc]
 playlist: https://www.youtube.com/playlist?list=PLT51IQDxyTcA

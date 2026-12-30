@@ -38,6 +38,7 @@ layout: default
     <div class="actions">
       <a href="mailto:{{ site.email }}?subject={{ page.title | url_encode }}">Email Josh</a>
       {% if page.privacy %}<a href="{{ page.privacy }}">Privacy policy</a>{% endif %}
+      {% if page.testflight %}<a href="{{ page.testflight | escape }}">Join TestFlight</a>{% endif %}
       {% for link in page.links %}
         <a href="{{ link.url | escape }}">{{ link.label | escape }}</a>
       {% endfor %}
@@ -46,17 +47,21 @@ layout: default
 </article>
 
 {% if site.data.bundle.apps contains page.slug %}{% include bundle.html %}{% endif %}
+{% assign others = site.apps | where_exp: 'app', 'app.unlisted != true' | where_exp: 'app', 'app.slug != page.slug' | sort: 'order' %}
+{% capture recommendations %}
+  {% if page.related %}
+    {% for name in page.related %}
+      {% assign match = others | where: 'slug', name | first %}
+      {% if match %}{% include card.html app=match %}{% endif %}
+    {% endfor %}
+  {% else %}
+    {% for other in others limit:3 %}{% include card.html app=other %}{% endfor %}
+  {% endif %}
+{% endcapture %}
+{% assign recommendations = recommendations | strip %}
+{% unless recommendations == empty %}
 <section class="related">
   <h2>More apps by Josh</h2>
-  <div class="grid">
-    {% if page.related %}
-      {% for name in page.related %}
-        {% assign match = site.apps | where: 'slug', name | first %}
-        {% if match %}{% include card.html app=match %}{% endif %}
-      {% endfor %}
-    {% else %}
-      {% assign others = site.apps | where_exp: 'app', 'app.slug != page.slug' | sort: 'order' %}
-      {% for other in others limit:3 %}{% include card.html app=other %}{% endfor %}
-    {% endif %}
-  </div>
+  <div class="grid">{{ recommendations }}</div>
 </section>
+{% endunless %}

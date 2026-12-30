@@ -4,7 +4,7 @@
     <div class="eyebrow">
       {% if include.featured %}✦ Featured app{% else %}{{ product.platforms | join: ' · ' | escape }}{% endif %}
     </div>
-    {% if product.hero_phones %}{% include icon.html app=product %}{% endif %}
+    {% if product.hero_phones or product.hero_image %}{% include icon.html app=product %}{% endif %}
     <h1>{{ product.title | escape }}</h1>
     <p>{{ product.description | escape }}</p>
     {% if include.featured %}
@@ -17,7 +17,9 @@
     {% endif %}
   </div>
   <div class="art" aria-hidden="true">
-    {% if product.hero_phones %}
+    {% if product.hero_image %}
+      <img class="hero-image" src="{{ product.hero_image | escape }}" alt="">
+    {% elsif product.hero_phones %}
       {% assign folder = product.image | split: '/' | pop | join: '/' %}
       {% for shot in product.screenshots limit:2 %}
         <div class="phone"><img src="{{ folder }}/{{ shot.file }}" alt=""></div>
