@@ -239,3 +239,23 @@ time { font-size: .95rem; color: var(--muted); }
 .post img { max-width: 100%; height: auto; }
 .post pre { overflow: auto; }
 .post .youtube { margin-block: 2rem; }
+
+/* Keep the artwork free to follow the existing scroll animation. */
+@keyframes settle {
+  from { opacity: 0; translate: 0 8px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero .intro, .journal > h1, .post h1 { animation: settle .38s ease-out; }
+  .entry, #apps .card { animation: settle .32s ease-out .06s backwards; }
+  #apps .card:nth-child(2) { animation-delay: .1s; }
+  #apps .card:nth-child(3) { animation-delay: .14s; }
+  .prose details[open] > :not(summary) { animation: settle .2s ease-out; }
+  .button, .filters button { transition: background-color .18s, color .18s, scale .15s; }
+  .button:active, .filters button:active { scale: .97; }
+  @media (hover: hover) {
+    .card .icon { transition: rotate .25s ease-out; }
+    .card:hover .icon { rotate: -4deg; }
+  }
+}
