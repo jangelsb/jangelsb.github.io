@@ -13,6 +13,7 @@ related: [agenda]
 links:
   - label: Change log
     url: https://sparkle.mds.jangelsb.dev/changelog.html
+playlist: https://www.youtube.com/playlist?list=PLFGX2RTiBaPk
 videos:
   - { id: qW9lVXVLDR8, label: Magic Device Switch 2.0 demo }
 ---

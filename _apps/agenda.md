@@ -17,6 +17,10 @@ links:
     url: https://testflight.apple.com/join/7WqDJKum
 privacy: /agenda/privacy
 related: [timer, calc]
+playlist: https://www.youtube.com/playlist?list=PLT51IQDxyTcA
+videos:
+  - { id: gbmOIh6oaf8, label: review³ for iOS }
+  - { id: ETlvqrH0Fck, label: review³ for Mac }
 screenshots:
   - { file: 1.webp, alt: Daily agenda with reminders and calendar events }
   - { file: 2.webp, alt: Creating a task with natural language }

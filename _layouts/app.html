@@ -4,12 +4,19 @@ layout: default
 <article style="--accent: {{ page.accent | default: '#48d6c3' }}">
   {% include hero.html app=page %}
 
-  {% for video in page.videos %}
-    <section class="demo">
-      <h2>{{ video.label | escape }}</h2>
-      {% include youtube.html video=video %}
-    </section>
-  {% endfor %}
+  {% if page.videos.size > 0 or page.playlist %}
+    <div class="demos">
+      {% for video in page.videos %}
+        <section class="demo">
+          <h2>{{ video.label | escape }}</h2>
+          {% include youtube.html video=video %}
+        </section>
+      {% endfor %}
+      {% if page.playlist %}
+        <a href="{{ page.playlist | escape }}">Watch the {{ page.title | escape }} playlist on YouTube ↗</a>
+      {% endif %}
+    </div>
+  {% endif %}
 
   {% if page.screenshots.size > 0 %}
     {% assign folder = page.image | split: '/' | pop | join: '/' %}

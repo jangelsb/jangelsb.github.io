@@ -45,6 +45,7 @@ order: 7
 screenshots:
   - { file: 1.webp, alt: "Choosing a session length" }
   - { file: 2.webp, alt: "Countdown with a pause button" }
+playlist: https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID
 videos:
   - { id: "VIDEO_ID_01", label: "Focus on iPhone" }
   - { id: "VIDEO_ID_02", label: "Focus on Mac" }
@@ -59,7 +60,8 @@ links:
   Screenshot filenames resolve relative to the icon. Use descriptive alt text.
   Existing apps keep their original image paths. A short `symbol` overrides the initials.
 - **Videos** — Copy the ID after `youtu.be/` or `watch?v=` without any extra parameters.
-  Use one item per demo. Omit missing videos entirely.
+  Use one item per demo. For a playlist, paste the full YouTube playlist URL into
+  `playlist`. Either field works on its own. Omit fields you don't have yet.
 - **Platforms** — Reuse `iPhone`, `iPad`, `Mac` or `Web` where applicable.
   New values automatically create new filters.
 - **Distribution** — Add one entry per destination under `downloads` for Apple,
