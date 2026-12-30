@@ -204,21 +204,34 @@ The public RSS feed at `/feed.xml` stays independent of email.
 
 ### Request a draft
 
-Add `newsletter: true` to a published post’s front matter. The default draft uses
-the title, description, a link to the full post, and Josh’s sign-off. Videos stay
-on the website. The other fields below are optional.
+Add `newsletter: true` to a post’s front matter to request a draft. The subject and
+intro default to the title and description. Only the first line below is required.
 
 ```yaml
 newsletter: true
-audience: mds
+audience: all
 email_subject: "One keyboard, two Macs"
-email_intro: "Here’s how to move your keyboard and trackpad between Macs."
+email_intro: "I use the same keyboard and trackpad at my desk for work and personal projects. Here’s how I switch between Macs."
+email_highlights:
+  - "Set up both Macs, even with different Apple IDs."
+  - "Wake the other Mac with a tap of the spacebar."
+email_cta: "Watch the walkthrough"
 ```
 
-- Choose `followers` (default), `customers` or `mds` (Magic Device Switch buyers,
-  product permalink `liknbj`). Review the audience in Gumroad before sending.
-- Preview locally without credentials or network calls using
-  `ruby .github/scripts/gumroad.rb YYYY-MM-DD-slug.md` with the actual filename.
+- `all` (default) means Gumroad’s Everyone audience, including eligible customers,
+  followers and affiliates. Override with `followers`, `customers` or `mds` (Magic
+  Device Switch buyers, product permalink `liknbj`). Check the audience in Gumroad.
+- Use plain text. The [shared email template](.github/scripts/email.html.erb) adds
+  the post title, optional bullets, a link to the article, a sign-off and an apps link.
+  Videos stay on the website. Gumroad controls the final presentation.
+- Preview any post locally, even without opting in. Replace the filename below and
+  open the resulting HTML in your browser. No network access or token is required.
+
+  ```sh
+  ruby .github/scripts/gumroad.rb --preview 2026-12-30-planning-between-meetings.md > /tmp/newsletter.html
+  open /tmp/newsletter.html
+  ```
+
 - Push to `master`. The workflow checks added or modified `_posts/*.md` files.
   Use lowercase letters, digits and hyphens in the slug, the filename date and
   the default blog permalink. An omitted flag, `newsletter: false` or

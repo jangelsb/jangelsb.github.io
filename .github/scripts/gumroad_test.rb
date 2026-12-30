@@ -23,6 +23,26 @@ class NewsletterTest < Minitest::Test
     assert_raises(RuntimeError) { Newsletter.new("../secret.md") }
   end
 
+  def test_audience_defaults_and_overrides
+    assert_equal "all", post.fields[:audience]
+    %w[all followers customers].each do |audience|
+      assert_equal audience, post("audience" => audience).fields[:audience]
+    end
+  end
+
+  def test_template_and_offline_preview
+    sample = post("email_subject" => "A & B", "email_cta" => "See <demo>",
+                  "email_highlights" => ["Fast & easy", "<script>"])
+    body = sample.fields[:body]
+    assert_includes body, "<li>Fast &amp; easy</li>"
+    assert_includes body, "&lt;script&gt;"
+    assert_includes body, "See &lt;demo&gt;"
+    assert_includes sample.preview, body
+    assert_includes sample.preview, "A &amp; B"
+    refute_includes post.fields[:body], "<ul>"
+    assert_raises(RuntimeError) { post("email_highlights" => "oops").fields }
+  end
+
   def test_product_and_overrides
     fields = post("audience" => "mds", "email_subject" => "New", "email_intro" => "Hello").fields
     assert_equal "New", fields[:subject]
@@ -57,7 +77,7 @@ class NewsletterTest < Minitest::Test
     data = URI.decode_www_form(@requests.last.body).to_h
     assert_equal %w[audience body draft subject], data.keys.sort
     assert_equal "true", data["draft"]
-    assert_equal "followers", data["audience"]
+    assert_equal "all", data["audience"]
     assert_includes data["body"], "Work &amp; &lt;home&gt;"
     assert_includes data["body"], "https://jangelsb.dev/blog/switch-macs/"
   end

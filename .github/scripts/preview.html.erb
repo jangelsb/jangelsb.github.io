@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%= subject %> — Draft preview</title>
+<style>
+  body { max-width: 580px; margin: 3rem auto; padding: 0 1rem; background: #f3f6f7; color: #192630; font: 16px/1.6 system-ui, sans-serif; overflow-wrap: anywhere; }
+  header, footer { color: #50616c; font-size: .88rem; }
+  article { background: white; border: 1px solid #dbe4e7; border-radius: 16px; padding: clamp(20px,5vw,40px); margin: 1rem 0; }
+  h2 { margin: 0; line-height: 1.2; font-size: 1.8rem; letter-spacing: -.03em; }
+  ul { padding-left: 1.3em; }
+  li { margin-bottom: .4em; }
+  a { color: #006f67; text-underline-offset: .2em; }
+  hr { border: 0; border-top: 1px solid #dbe4e7; margin-top: 2rem; }
+  article p:last-child { font-size: .9rem; margin-bottom: 0; }
+</style>
+<header>
+  <strong>Draft preview</strong> · Audience <%= audience %><br>
+  <strong>Subject</strong> <%= subject %>
+</header>
+<article><%= body %></article>
+<footer>Gumroad controls the final styling and unsubscribe options.</footer>
+</html>

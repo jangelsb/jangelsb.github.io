@@ -2,6 +2,7 @@
 
 require "cgi"
 require "date"
+require "erb"
 require "json"
 require "net/http"
 require "yaml"
@@ -37,22 +38,44 @@ class Newsletter
     raise "Provide a single-line subject" unless subject.is_a?(String) && !subject.strip.empty? && !subject.match?(/[\r\n]/)
     raise "Provide an email intro or description" unless intro.is_a?(String) && !intro.strip.empty?
 
-    body = <<~HTML
-      <p>#{CGI.escapeHTML(intro)}</p>
-      <p><a href="#{url}">Read the full post</a></p>
-      <p>Josh</p>
-    HTML
-    audience = @post.fetch("audience", "followers")
+    highlights = @post.fetch("email_highlights", [])
+    unless highlights.is_a?(Array) && highlights.all? { |item| item.is_a?(String) && !item.strip.empty? }
+      raise "Use a list of plain text highlights"
+    end
+
+    body = template("email").result_with_hash(
+      heading: CGI.escapeHTML(@post.fetch("title")),
+      intro: CGI.escapeHTML(intro),
+      highlights: highlights.map { |item| CGI.escapeHTML(item) },
+      url: url,
+      cta: CGI.escapeHTML(@post.fetch("email_cta", "Read the full post"))
+    )
+    audience = @post.fetch("audience", "all")
     case audience
-    when "followers", "customers"
+    when "all", "followers", "customers"
       target = { audience: audience }
     when "mds"
       target = { audience: "product", link_id: "liknbj" }
     else
-      raise "Choose followers, customers or mds for audience"
+      raise "Choose all, followers, customers or mds for audience"
     end
 
     target.merge(subject: subject, body: body, draft: "true")
+  end
+
+  def preview
+    draft = fields
+    template("preview").result_with_hash(
+      subject: CGI.escapeHTML(draft[:subject]),
+      audience: @post.fetch("audience", "all"),
+      body: draft[:body]
+    )
+  end
+
+  private
+
+  def template(name)
+    ERB.new(File.read(File.join(__dir__, "#{name}.html.erb")), trim_mode: "-")
   end
 end
 
@@ -129,6 +152,11 @@ def changed_posts
 end
 
 if $PROGRAM_NAME == __FILE__
+  if ARGV.size == 2 && ARGV.first == "--preview"
+    puts Newsletter.new(ARGV.last).preview
+    exit
+  end
+
   create = ARGV == ["--create-drafts"]
   abort "Usage: ruby #{$PROGRAM_NAME} POST_FILENAME.md" unless create || ARGV.size == 1
   (create ? changed_posts : ARGV).each do |filename|
