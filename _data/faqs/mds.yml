@@ -1,0 +1,14 @@
+- question: Can I switch between a work Mac and a personal Mac with different Apple IDs?
+  answer: |
+    Yes. Magic Device Switch pairs your devices over Bluetooth. The two Macs
+    don’t need to share an Apple ID.
+
+- question: Why didn’t my keyboard disconnect when my Mac went to sleep?
+  answer: |
+    Since version 2.0, sleep alone leaves the keyboard paired. The other Mac
+    requests it when you dock. You can also unpair it manually.
+
+- question: Can I move my license to a new Mac?
+  answer: |
+    Yes. One license covers **five active computers**. Deregister your old Mac
+    to free up a spot for the new one.

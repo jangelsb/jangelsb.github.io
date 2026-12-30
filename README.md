@@ -136,3 +136,17 @@ and privacy policy. Run `bundle exec jekyll build --strict_front_matter` before 
   Edit [projects](_includes/projects.md) for Alfred and BetterTouchTool links.
 - Confirm store IDs, demo URLs and artwork with Josh when unavailable. Keep placeholder
   links out of published pages. Verify the generated HTML under `_site/` without committing it.
+
+## Edit FAQs
+
+Open [review³ questions](_data/faqs/agenda.yml) or [Magic Device Switch questions](_data/faqs/mds.yml).
+Copy a block, edit it, and reorder blocks to change the display order. Answers accept Markdown.
+For another app, create `_data/faqs/<app filename without .md>.yml`. No template edits are needed.
+
+```yaml
+- question: "Where can I see a demo?"
+  answer: |
+    Watch the [walkthrough](https://www.youtube.com/watch?v=gbmOIh6oaf8).
+```
+
+Link directly to the section with `/agenda#faq` or `/mds#faq`.

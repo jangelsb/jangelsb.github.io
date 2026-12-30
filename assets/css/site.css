@@ -221,3 +221,8 @@ button[aria-pressed=true] { background: var(--ink); color: var(--bg); }
 .prose summary { cursor: pointer; font-weight: 600; }
 .related { border-top: 1px solid var(--line); }
 .bundle + .related { border: none; }
+
+#faq { scroll-margin-top: 2rem; }
+#faq details { margin-top: .6rem; border: 1px solid var(--line); }
+#faq summary::marker { color: var(--link); }
+#faq p:last-child { margin-bottom: 0; }

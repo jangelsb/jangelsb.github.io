@@ -1,0 +1,12 @@
+{% assign questions = site.data.faqs[page.slug] %}
+{% if questions.size > 0 %}
+  <section id="faq">
+    <h2>Frequently asked questions</h2>
+    {% for item in questions %}
+      <details>
+        <summary>{{ item.question | escape }}</summary>
+        {{ item.answer | markdownify }}
+      </details>
+    {% endfor %}
+  </section>
+{% endif %}
