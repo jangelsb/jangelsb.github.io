@@ -1,5 +1,8 @@
 ---
 title: next.calc
+search_title: Editable calculator with history for iPhone and iPad
+seo:
+  name: next.calc
 description: Edit calculations like text, see answers as you type and save the steps for later.
 image: /assets/images/source/nextcalc/appicon.webp
 platforms: [iPhone, iPad]

@@ -33,6 +33,44 @@ Without artwork the site uses the first two letters of the title. For an unrelea
 `published: false` above the closing `---` to omit it from the build.
 Files in a public repository and static assets can still be read.
 
+## Update an existing app
+
+Edit the settings between the first two `---` lines in its `_apps/*.md` file.
+For example, [Magic Device Switch](_apps/mds.md) controls the Mac app, and
+[agenda.md](_apps/agenda.md) controls review³ on both iOS and Mac.
+
+| Goal | Setting |
+| --- | --- |
+| Feature an app | Move `featured: true` to its file. Lowest `order` wins a tie. |
+| Hide a listing | Add `unlisted: true`. Remove it to restore the listing. |
+| Add a beta invite under Support | Add `testflight: https://testflight.apple.com/join/YOUR_CODE`. Delete the line to remove it. |
+| Make TestFlight the main action | Put the invite in `downloads` with a “Join TestFlight” label instead. |
+| Change the hero artwork | Set `hero_image: /assets/apps/focus/mac.webp` to a wide screenshot or transparent cutout. |
+
+For a Mac app, set `platforms: [Mac]` and use the Mac App Store, Gumroad or a direct
+download in `downloads`. A single app can list multiple platforms and buttons.
+`hero_image` displays the whole image on the product page and when featured.
+It takes precedence over `hero_phones`. Remove both settings to show the tilted icon.
+
+An unlisted page stays public at its original URL. It disappears from the homepage,
+recommendations and sitemap. A bundle is hidden if any member is unlisted.
+This does not prevent search engines from indexing a direct link.
+
+## Search visibility
+
+Write a short `search_title` describing the task and platform. The template prepends
+the app name. Keep `seo.name` in sync with `title` for structured data.
+
+```yaml
+search_title: Focus timer for Mac
+seo:
+  name: Focus
+```
+
+Use the description and opening paragraph to explain what the app does in customers’
+words. The sitemap at `/sitemap.xml` updates automatically. For standalone web apps
+it points to `launch`, so keep the title and description in that tool’s HTML current.
+
 ## Optional fields
 
 Add any of these inside the same front matter block. See [review³](_apps/agenda.md)
@@ -51,9 +89,7 @@ videos:
   - { id: "VIDEO_ID_02", label: "Focus on Mac" }
 related: [agenda, timer]
 privacy: /focus/privacy
-links:
-  - label: Join the beta
-    url: https://example.com/replace-me
+testflight: https://testflight.apple.com/join/YOUR_CODE
 ```
 
 - **Artwork** — Put a square icon and screenshots together in `assets/apps/focus/`.

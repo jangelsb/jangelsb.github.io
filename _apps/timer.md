@@ -1,5 +1,8 @@
 ---
 title: re:timer
+search_title: Synced timers for iPhone and iPad
+seo:
+  name: re:timer
 description: Run multiple timers and keep them in sync across devices with Apple Reminders.
 image: /assets/images/source/retimer/appicon.webp
 platforms: [iPhone, iPad]

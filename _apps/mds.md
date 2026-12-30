@@ -1,5 +1,8 @@
 ---
 title: Magic Device Switch
+search_title: Switch a Magic Keyboard or Trackpad between Macs
+seo:
+  name: Magic Device Switch
 description: Share a Magic Keyboard or Trackpad between Macs, even with different Apple IDs.
 image: /assets/images/source/mds/appicon.webp
 platforms: [Mac]

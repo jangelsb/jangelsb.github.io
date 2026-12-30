@@ -3,7 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% seo %}
+  {% if page.search_title %}
+    <title>{{ page.title | escape }} – {{ page.search_title | escape }}</title>
+    {% seo title=false %}
+  {% else %}
+    {% seo %}
+  {% endif %}
   <link rel="icon" href="{{ page.image | default: '/assets/images/source/jangelsb_profile_pic.webp' }}">
   <link rel="stylesheet" href="/assets/css/site.css">
 </head>

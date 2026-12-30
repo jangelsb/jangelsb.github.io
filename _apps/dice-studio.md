@@ -1,5 +1,8 @@
 ---
 title: Dice Studio
+search_title: 3D dice roll animation tool
+seo:
+  name: Dice Studio
 description: Design a 3D dice roll, add modifiers and export the animation.
 platforms: [Web]
 accent: "#cd96ed"
