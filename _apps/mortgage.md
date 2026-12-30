@@ -1,5 +1,6 @@
 ---
 title: Mortgage Analyzer Pro
+unlisted: true
 search_title: Compare mortgage rates and builder incentives
 seo:
   name: Mortgage Analyzer Pro

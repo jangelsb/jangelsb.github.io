@@ -1,5 +1,6 @@
 ---
 title: Dice Studio
+unlisted: true
 search_title: 3D dice roll animation tool
 seo:
   name: Dice Studio
