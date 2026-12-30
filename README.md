@@ -182,13 +182,53 @@ Here's how I set up [Magic Device Switch](/mds).
 - Publish through the same GitHub Pages workflow as the apps. The blog index,
   sitemap, linked app pages and RSS feed update when Jekyll rebuilds.
 
-## Newsletter
+## Gumroad newsletter drafts
 
-`newsletter_url` in [the site config](_config.yml) controls all signup links.
-It currently opens the existing Google Form. Restart Jekyll after editing the config.
+Signup buttons use [Josh’s Gumroad subscribe page](https://jangelsb.gumroad.com/subscribe).
+Change `newsletter_url` in `_config.yml` and restart Jekyll to change the destination.
+The public RSS feed at `/feed.xml` stays independent of email.
 
-After deployment, connect `https://jangelsb.dev/feed.xml` to an RSS-to-email service.
-The feed includes the latest 20 post titles, dates, summaries and links. Keep the
-post URL in the email template so readers can watch videos and find the apps.
-Start in draft mode and review recipients before sending. Publishing this site
-alone does not send email. Keep subscriber addresses and credentials out of Git.
+### One-time setup
+
+1. [Register a dedicated Gumroad application](https://gumroad.com/settings/advanced#application-form).
+   For a personal token use **Generate access token** on the application page.
+   [Gumroad’s API](https://gumroad.com/api) accepts OAuth scope `edit_emails` or
+   `account`. Prefer `edit_emails` if available. If the generator offers only Read
+   only and Full access, only Full access can write drafts. That grants broad
+   account permissions. Neither option limits the token to drafts.
+2. Add the **access token** as a [GitHub Actions repository secret](https://github.com/jangelsb/jangelsb.github.io/settings/secrets/actions/new)
+   named `GUMROAD_ACCESS_TOKEN`. Never put it in Markdown, a chat, a workflow file
+   or a repository variable. Restrict who can change your workflows.
+3. Ensure GitHub Actions is enabled and the workflow is on `master`. No separate
+   email provider, subscriber export or RSS connection is needed.
+
+### Request a draft
+
+Add `newsletter: true` to a published post’s front matter. The default draft uses
+the title, description, a link to the full post, and Josh’s sign-off. Videos stay
+on the website. The other fields below are optional.
+
+```yaml
+newsletter: true
+audience: mds
+email_subject: "One keyboard, two Macs"
+email_intro: "Here’s how to move your keyboard and trackpad between Macs."
+```
+
+- Choose `followers` (default), `customers` or `mds` (Magic Device Switch buyers,
+  product permalink `liknbj`). Review the audience in Gumroad before sending.
+- Preview locally without credentials or network calls using
+  `ruby .github/scripts/gumroad.rb YYYY-MM-DD-slug.md` with the actual filename.
+- Push to `master`. The workflow checks added or modified `_posts/*.md` files.
+  Use lowercase letters, digits and hyphens in the slug, the filename date and
+  the default blog permalink. An omitted flag, `newsletter: false` or
+  `published: false` skips creation.
+- Open **Gumroad → Emails → Drafts**. Check the link after Pages deploys, edit
+  your copy and confirm recipients. The workflow never sends or schedules email.
+- For a missed run, use **Actions → Gumroad newsletter drafts → Run workflow**
+  on `master` and enter only the filename. The opt-in flag still applies.
+  The script skips an existing draft, scheduled email or published email that
+  contains the post URL. Edit drafts directly in Gumroad. Removing the URL,
+  renaming a post or deleting the draft can allow a second draft on a later run.
+- Run `ruby .github/scripts/gumroad_test.rb` with Minitest to test against simulated
+  API responses. The test suite uses no real token.
