@@ -65,7 +65,6 @@ nav, footer { color: var(--muted); font-size: .94rem; gap: 1.6rem; }
 footer { border-top: 1px solid var(--line); }
 footer span { margin-right: auto; }
 .icon {
-  --icon-shadow: 0 6px 14px #0002;
   display: grid;
   place-items: center;
   width: 76px;
@@ -73,10 +72,10 @@ footer span { margin-right: auto; }
   font-size: 2.6rem;
   font-weight: 600;
   color: var(--accent);
+  background: linear-gradient(140deg, #282a30, #060608);
   border-radius: 23%;
+  box-shadow: 0 6px 14px #0002;
 }
-span.icon { background: linear-gradient(140deg, #282a30, #060608); box-shadow: var(--icon-shadow); }
-img.icon { filter: drop-shadow(var(--icon-shadow)); }
 
 /* Homepage */
 .home-intro { margin-block: clamp(1rem, 3vw, 2rem) 1.5rem; }
@@ -121,11 +120,11 @@ img.icon { filter: drop-shadow(var(--icon-shadow)); }
 .hero .button:hover, .button:hover { text-decoration: none; filter: brightness(.9); }
 .art { position: relative; display: grid; place-items: center; }
 .hero-image { width: 92%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 16px 24px #0005); }
-.art > .icon { --icon-shadow: 0 30px 60px #0005; width: 48%; font-size: clamp(5rem, 12vw, 12rem); rotate: 9deg; }
+.art > .icon { width: 48%; font-size: clamp(5rem, 12vw, 12rem); rotate: 9deg; box-shadow: 0 30px 60px #0005; }
 
 .spotlight { border-radius: 24px; }
 .spotlight .intro { padding: clamp(1.25rem, 3.5vw, 2.5rem); }
-.spotlight .icon { --icon-shadow: 0 0 0 transparent; width: 56px; font-size: 1.7rem; }
+.spotlight .icon { width: 56px; font-size: 1.7rem; box-shadow: none; }
 .spotlight h2 { margin-top: .65rem; font-size: clamp(2.4rem, 5vw, 3.5rem); }
 .spotlight p { margin: .5rem 0 1rem; font-size: 1rem; }
 .spotlight .button { border-radius: 10px; }
@@ -342,6 +341,10 @@ time { font-size: .95rem; color: var(--muted); }
   to { opacity: 1; }
 }
 
+@keyframes banner-icon-arrival {
+  from { rotate: 0deg; }
+}
+
 @keyframes catalog-move {
   from { translate: var(--catalog-x) var(--catalog-y); }
   to { translate: 0 0; }
@@ -360,6 +363,7 @@ time { font-size: .95rem; color: var(--muted); }
 
 @media (prefers-reduced-motion: no-preference) {
   main { animation: settle .46s cubic-bezier(.2, .7, .3, 1); }
+  .hero .art > .icon { animation: banner-icon-arrival .65s cubic-bezier(.2, .7, .3, 1); }
   #apps .grid { --catalog-settle: .44s cubic-bezier(.2, .75, .3, 1); }
   .catalog-card-move { z-index: 1; animation: catalog-move var(--catalog-settle) .045s both; }
   .catalog-card-enter { animation: catalog-enter var(--catalog-settle) both; }
