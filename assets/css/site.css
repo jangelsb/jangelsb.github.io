@@ -22,7 +22,7 @@
   --accent: #48d6c3;
   --link: #116b65;
   --gap: clamp(20px, 3vw, 36px);
-  font: 100%/1.55 Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font: 100%/1.55 Chalkduster, "Comic Sans MS", fantasy;
 }
 @media (prefers-color-scheme: dark) {
   :root {
