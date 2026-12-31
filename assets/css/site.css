@@ -41,7 +41,6 @@ h1, h2, h3, p { margin: 0; }
 h1, h2, h3 {
   overflow-wrap: anywhere;
   line-height: 1.1;
-  letter-spacing: -.035em;
   text-wrap: balance;
 }
 h1 { font-size: clamp(2.6rem, 5vw, 4.5rem); }
@@ -60,7 +59,7 @@ header, footer, nav, .brand, .actions, .bundle, .meta, .catalog-heading, .filter
 header, .catalog-heading, .meta { justify-content: space-between; }
 header, footer { padding: 1.6rem 0; font-weight: 550; }
 nav, footer { color: var(--muted); font-size: .94rem; gap: 1.6rem; }
-.brand { font-size: 1.18rem; letter-spacing: -.035em; gap: .65rem; }
+.brand { font-size: 1.18rem; gap: .65rem; }
 .brand img { border-radius: 50%; }
 footer { border-top: 1px solid var(--line); }
 footer span { margin-right: auto; }
@@ -102,7 +101,7 @@ footer span { margin-right: auto; }
 }
 .intro { padding: clamp(36px, 5vw, 68px) 0 clamp(36px, 5vw, 68px) clamp(32px, 5vw, 68px); }
 .eyebrow { color: var(--accent); font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; margin-bottom: 1.6rem; }
-.hero h1 { font-size: clamp(2.7rem, 5.8vw, 5rem); letter-spacing: -.045em; }
+.hero h1 { font-size: clamp(2.7rem, 5.8vw, 5rem); }
 .hero p { margin: 1rem 0 2rem; max-width: 37ch; color: #d5e2e9; font-size: clamp(1.06rem, 1.6vw, 1.28rem); }
 .actions { gap: 1.2rem; font-weight: 600; }
 .button, button {
