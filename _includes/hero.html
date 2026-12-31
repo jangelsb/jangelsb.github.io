@@ -1,26 +1,39 @@
 {% assign product = include.app %}
-<section class="hero" style="--accent: {{ product.accent | default: '#48d6c3' }}">
+<section class="hero{% if include.spotlight %} spotlight{% endif %}" aria-labelledby="banner-title"
+         style="--accent: {{ product.accent | default: '#48d6c3' }}">
   <div class="intro">
-    <div class="eyebrow">{{ product.platforms | join: ' · ' | escape }}</div>
-    {% if product.hero_phones or product.hero_image %}{% include icon.html app=product %}{% endif %}
-    <h1>{{ product.title | escape }}</h1>
-    <p>{{ product.description | escape }}</p>
-    {% include downloads.html app=product %}
-    {% if product.price or product.platform_prices %}
-      <div class="offer">
-        {% if product.platform_prices %}
-          {% include prices.html app=product %}
-        {% else %}
-          {{ product.price_detail | default: product.price | escape }}
-        {% endif %}
-        {% if product.subscription == false %}
-          {% if product.trial_days %} one-time{% else %} · No subscription{% endif %}
-        {% endif %}
-      </div>
+    {% if include.spotlight %}
+      {% if product.hero_screenshot or product.hero_image or product.hero_phones %}
+        {% include icon.html app=product %}
+      {% endif %}
+      <h2 id="banner-title">{{ product.title | escape }}</h2>
+      <p>{{ product.featured_note | default: product.description | escape }}</p>
+      <a class="button" href="{{ product.url }}">See {{ product.title | escape }} →</a>
+    {% else %}
+      <div class="eyebrow">{{ product.platforms | join: ' · ' | escape }}</div>
+      <h1 id="banner-title">{{ product.title | escape }}</h1>
+      <p>{{ product.description | escape }}</p>
+      {% include downloads.html app=product %}
+      {% if product.price or product.platform_prices %}
+        <div class="offer">
+          {% if product.platform_prices %}
+            {% include prices.html app=product %}
+          {% else %}
+            {{ product.price_detail | default: product.price | escape }}
+          {% endif %}
+          {% if product.subscription == false %}
+            {% if product.trial_days %} one-time{% else %} · No subscription{% endif %}
+          {% endif %}
+        </div>
+      {% endif %}
     {% endif %}
   </div>
-  <div class="art" aria-hidden="true">
-    {% if product.hero_image %}
+  <div class="art{% if product.hero_screenshot %} art-screenshot{% endif %}">
+    {% if product.hero_screenshot %}
+      <div class="screenshot-frame{% if product.hero_screenshot.preframed %} screenshot-preframed{% endif %}">
+        <img src="{{ product.hero_screenshot.image | escape }}" alt="{{ product.hero_screenshot.alt | escape }}">
+      </div>
+    {% elsif product.hero_image %}
       <img class="hero-image" src="{{ product.hero_image | escape }}" alt="">
     {% elsif product.hero_phones %}
       {% assign folder = product.image | split: '/' | pop | join: '/' %}

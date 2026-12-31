@@ -1,13 +1,22 @@
-<h2><%= heading %></h2>
-<p><%= intro %></p>
-<% unless highlights.empty? -%>
-<ul>
-<% highlights.each do |item| -%>
-  <li><%= item %></li>
-<% end -%>
-</ul>
-<% end -%>
-<p><strong><a href="<%= url %>"><%= cta %> →</a></strong></p>
-<p>Thanks for reading,<br>Josh</p>
-<hr>
-<p><a href="https://jangelsb.dev/#apps">Explore my apps</a></p>
+<style>
+  @font-face {
+    font-family: Inter;
+    src: url('https://jangelsb.dev/assets/fonts/inter/InterVariable.woff2') format('woff2');
+    font-weight: 100 900;
+  }
+</style>
+<div style="font-family: Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif">
+  <h2><%= heading %></h2>
+  <p><%= intro %></p>
+  <% unless highlights.empty? -%>
+  <ul>
+    <% highlights.each do |item| -%>
+    <li><%= item %></li>
+    <% end -%>
+  </ul>
+  <% end -%>
+  <p><strong><a href="<%= url %>"><%= cta %> →</a></strong></p>
+  <p>Thanks for reading,<br>Josh</p>
+  <hr>
+  <p><a href="https://jangelsb.dev/#apps">Explore my apps</a></p>
+</div>

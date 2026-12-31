@@ -12,23 +12,7 @@ intro: I make apps for iPhone, iPad, and Mac.
   <p>{{ page.intro | escape }}</p>
 </section>
 
-{% if featured %}
-  <section class="spotlight" aria-labelledby="featured-title">
-    <div>
-      {% include icon.html app=featured %}
-      <h2 id="featured-title">{{ featured.title | escape }}</h2>
-      <p>{{ featured.featured_note | default: featured.description | escape }}</p>
-      <a class="button" href="{{ featured.url }}">See {{ featured.title | escape }} →</a>
-    </div>
-    {% if featured.screenshots.size > 0 %}
-      {% assign shot = featured.screenshots | first %}
-      {% assign folder = featured.image | split: '/' | pop | join: '/' %}
-      <img class="spotlight-shot" src="{{ folder }}/{{ shot.file }}" alt="{{ shot.alt | escape }}">
-    {% elsif featured.hero_image %}
-      <img class="spotlight-shot" src="{{ featured.hero_image | escape }}" alt="">
-    {% endif %}
-  </section>
-{% endif %}
+{% if featured %}{% include hero.html app=featured spotlight=true %}{% endif %}
 
 <section id="apps">
   <span id="portfolio"></span>
@@ -51,4 +35,4 @@ intro: I make apps for iPhone, iPad, and Mac.
   {% capture projects %}{% include projects.md %}{% endcapture %}
   {{ projects | markdownify }}
 </section>
-<script src="/assets/scripts/catalog.js" defer></script>
+<script src="/assets/scripts/catalog.js" type="module"></script>

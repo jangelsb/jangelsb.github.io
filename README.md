@@ -46,12 +46,16 @@ For example, [Magic Device Switch](_apps/mds.md) controls the Mac app, and
 | Add a beta invite under Support | Add `testflight: https://testflight.apple.com/join/YOUR_CODE`. Delete the line to remove it. |
 | Make TestFlight the main action | Put the invite in `downloads` with a “Join TestFlight” label instead. |
 | Change the product hero artwork | Set `hero_image: /assets/apps/focus/mac.webp` to a wide screenshot or transparent cutout. |
+| Add a personal note below the banner | Put your note in `maker_note`. |
+| Add a short feature example | Set `workflow.example` and `workflow.detail`, with an optional `workflow.image` and `workflow.alt`. |
 
 For a Mac app, set `platforms: [Mac]` and use the Mac App Store, Gumroad or a direct
 download in `downloads`. A single app can list multiple platforms and buttons.
-`hero_image` displays the whole image on the product page. The homepage spotlight
-uses the first screenshot, falling back to `hero_image` when no screenshot is set.
-It takes precedence over `hero_phones`. Remove both settings to show the tilted icon.
+Product pages and the homepage spotlight use the same banner. Set
+`hero_screenshot.image` and `hero_screenshot.alt` for a single portrait screenshot
+in a phone frame. Use `preframed: true` inside `hero_screenshot` for App Store artwork
+that already uses the same phone frame and caption layout as review³. A wide
+`hero_image` is also supported. The banner uses the app icon by default.
 
 An unlisted page stays public at its original URL. It disappears from the homepage,
 recommendations and sitemap. A bundle is hidden if any member is unlisted.
@@ -81,6 +85,10 @@ for two stores and [re:timer](_apps/timer.md) for a demo.
 image: /assets/apps/focus/icon.webp
 accent: "#65dbbc"
 order: 7
+maker_note: I built Focus to keep my favorite timers one tap away.
+workflow:
+  example: Start a 25-minute focus session
+  detail: Pick a saved session to start the timer in one tap.
 screenshots:
   - { file: 1.webp, alt: "Choosing a session length" }
   - { file: 2.webp, alt: "Countdown with a pause button" }
