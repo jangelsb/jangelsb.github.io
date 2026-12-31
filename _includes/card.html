@@ -1,24 +1,11 @@
 <a class="card" href="{{ include.app.launch | default: include.app.url }}"
    style="--accent: {{ include.app.accent | default: '#48d6c3' }}"
    data-platforms="{{ include.app.platforms | join: '|' | escape }}">
-  <div class="card-top">
-    {% include icon.html app=include.app %}
-    {% if include.app.trial_days %}
-      <div class="trial-offer">
-        <span class="price">{{ include.app.trial_days }}-day free trial</span>
-        {% if include.app.price %}<small>{{ include.app.price | escape }}{% if include.app.subscription == false %} one-time{% endif %}</small>{% endif %}
-      </div>
-    {% elsif include.app.platform_prices %}
-      <div class="platform-prices">{% include prices.html app=include.app %}</div>
-    {% elsif include.app.price %}
-      <span class="price">{{ include.app.price | escape }}</span>
-    {% endif %}
-  </div>
+  {% include icon.html app=include.app %}
   <h3>{{ include.app.title | escape }}</h3>
   <p>{{ include.app.description | escape }}</p>
   <div class="meta">
     <span>{{ include.app.platforms | join: ' · ' | escape }}</span>
-    {% if include.app.launch %}<strong>Open app ↗</strong>
-    {% elsif include.catalog != true %}<strong>Explore →</strong>{% endif %}
+    <strong>{% if include.app.launch %}Open app ↗{% else %}Details →{% endif %}</strong>
   </div>
 </a>

@@ -65,14 +65,7 @@ footer span { margin-right: auto; }
 }
 
 /* Homepage */
-.home-intro {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1.25rem;
-  margin-block: clamp(1.5rem, 4vw, 3.5rem) 2rem;
-}
-.home-intro img { border-radius: 23%; }
+.home-intro { margin-block: clamp(1rem, 3vw, 2rem) 1.5rem; }
 .home-intro h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
 .home-intro p { margin-top: .35rem; font-size: 1.15rem; }
 .spotlight {
@@ -82,20 +75,24 @@ footer span { margin-right: auto; }
   justify-content: space-between;
   gap: 1.25rem 2rem;
   padding: clamp(1.25rem, 4vw, 2.5rem);
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 18px;
+  color: white;
+  background: linear-gradient(115deg, #0b141d 35%, #16424a);
+  border-radius: 24px;
 }
-.spotlight > div { flex: 1 1 18rem; }
-.spotlight .icon, .catalog-list .icon { width: 56px; font-size: 1.7rem; box-shadow: none; }
-.spotlight h2 { margin-block: .7rem .4rem; }
-.spotlight a { display: inline-block; margin-top: .85rem; color: var(--link); font-weight: 600; }
+.spotlight > div { flex: 1 1 16rem; }
+.spotlight .icon { width: 56px; font-size: 1.7rem; box-shadow: none; }
+.spotlight h2 { margin-block: .65rem .45rem; font-size: clamp(2.4rem, 5vw, 3.5rem); }
+.spotlight p { max-width: 42ch; color: #d5e2e9; }
+.spotlight .button { display: inline-block; margin-top: 1rem; color: #0b141d; background: white; border-radius: 10px; }
 .spotlight-shot {
-  width: min(100%, 240px);
-  height: 192px;
+  width: min(100%, 320px);
+  height: 216px;
   object-fit: cover;
-  object-position: 50% 32%;
+  object-position: 50% 39%;
   border-radius: 12px;
+}
+@media (max-width: 740px) {
+  .spotlight-shot { width: 100%; max-width: 420px; height: 168px; }
 }
 
 /* Product introductions */
@@ -174,37 +171,6 @@ footer span { margin-right: auto; }
 button { padding: .62rem 1rem; color: var(--muted); background: transparent; }
 button:hover { background: var(--line); }
 button[aria-pressed=true] { background: var(--ink); color: var(--bg); }
-.catalog-list { border-top: 1px solid var(--line); }
-.catalog-list .card {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  grid-template-areas: "icon title price" "icon description price" "icon meta price";
-  align-items: center;
-  gap: .3rem 1rem;
-  padding: 1.1rem .25rem;
-  background: transparent;
-  border: 0;
-  border-bottom: 1px solid var(--line);
-  border-radius: 0;
-  animation: none;
-  transition: none;
-}
-.catalog-list .card:hover { transform: none; }
-.catalog-list .card:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
-.catalog-list .card-top { display: contents; }
-.catalog-list .icon { grid-area: icon; }
-.catalog-list .card h3 { grid-area: title; margin: 0; }
-.catalog-list .card p { grid-area: description; }
-.catalog-list .meta { grid-area: meta; justify-content: start; padding: 0; }
-.catalog-list .card-top > :not(.icon) { grid-area: price; }
-.catalog-list .price, .catalog-list .trial-offer small { padding: 0; background: transparent; }
-@media (max-width: 560px) {
-  .catalog-list .card {
-    grid-template-columns: auto minmax(0, 1fr);
-    grid-template-areas: "icon title" "icon description" "icon meta" ". price";
-  }
-  .catalog-list .card-top > :not(.icon) { justify-items: start; }
-}
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .card, .bundle {
   background: var(--panel);
@@ -372,13 +338,6 @@ time { font-size: .95rem; color: var(--muted); }
   }
 }
 
-.card-top { display: flex; align-items: center; justify-content: space-between; gap: .5rem; width: 100%; flex-wrap: wrap; }
-.price { background: var(--bg); padding: .35rem .75rem; border-radius: 1rem; font-size: .875rem; font-weight: 600; }
-.platform-prices, .trial-offer { display: grid; justify-items: end; gap: .25rem; }
 .platform-price { display: inline-block; }
-.platform-prices .platform-price { font-size: .9rem; font-weight: 600; }
-.platform-prices .platform-price span { color: var(--muted); font-weight: 400; }
-.offer .platform-price:not([hidden]) + .platform-price::before { content: " · "; }
-.trial-offer small { color: var(--muted); padding-right: .75rem; }
-.pricing-note { margin-top: .4rem; font-size: .95rem; }
+.offer .platform-price + .platform-price::before { content: " · "; }
 .offer { margin-top: 1rem; color: #e6f3f6; font-size: .9rem; }

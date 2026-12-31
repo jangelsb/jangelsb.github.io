@@ -8,11 +8,8 @@ intro: I make apps for iPhone, iPad, and Mac.
 {% assign featured = apps | where: 'featured', true | first %}
 
 <section class="home-intro" aria-labelledby="home-title">
-  <img src="/assets/images/source/jangelsb_profile_pic.webp" width="76" height="76" alt="">
-  <div>
-    <h1 id="home-title">{{ page.intro_heading | escape }}</h1>
-    <p>{{ page.intro | escape }}</p>
-  </div>
+  <h1 id="home-title">{{ page.intro_heading | escape }}</h1>
+  <p>{{ page.intro | escape }}</p>
 </section>
 
 {% if featured %}
@@ -21,7 +18,7 @@ intro: I make apps for iPhone, iPad, and Mac.
       {% include icon.html app=featured %}
       <h2 id="featured-title">{{ featured.title | escape }}</h2>
       <p>{{ featured.featured_note | default: featured.description | escape }}</p>
-      <a href="{{ featured.url }}">See {{ featured.title | escape }} →</a>
+      <a class="button" href="{{ featured.url }}">See {{ featured.title | escape }} →</a>
     </div>
     {% if featured.screenshots.size > 0 %}
       {% assign shot = featured.screenshots | first %}
@@ -36,11 +33,7 @@ intro: I make apps for iPhone, iPad, and Mac.
 <section id="apps">
   <span id="portfolio"></span>
   <div class="catalog-heading">
-    <div>
-      <h2>All apps</h2>
-      {% assign standalone = apps | where_exp: 'app', 'app.subscription == false' %}
-      <p class="pricing-note">{% if standalone.size == apps.size and apps.size > 0 %}No subscriptions. {% endif %}Prices in USD.</p>
-    </div>
+    <h2>All apps</h2>
     <div class="filters" role="group" aria-label="Filter by platform" hidden>
       <button aria-pressed="true" data-filter="">All</button>
       {% assign platforms = apps | map: 'platforms' | uniq %}
@@ -49,8 +42,8 @@ intro: I make apps for iPhone, iPad, and Mac.
       {% endfor %}
     </div>
   </div>
-  <div class="catalog-list">
-    {% for app in apps %}{% include card.html app=app catalog=true %}{% endfor %}
+  <div class="grid">
+    {% for app in apps %}{% include card.html app=app %}{% endfor %}
   </div>
 </section>
 {% include bundle.html %}

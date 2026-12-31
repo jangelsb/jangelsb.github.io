@@ -249,10 +249,10 @@ email_cta: "Watch the walkthrough"
 
 ## Pricing
 
-Set `price: "$9.99"` or `price: "Free"` for the card and product page. For a trial, add
+Set `price: "$9.99"` or `price: "Free"` for the product page. For a trial, add
 `trial_days: 30` and lead the download button label with the free trial. Optional `price_detail` overrides the hero price.
 For different prices by device, replace `price` with groups matching your app’s
-`platforms`. Cards and the hero use the same values and follow the homepage filter.
+`platforms`.
 
 ```yaml
 platform_prices:
@@ -263,5 +263,4 @@ platform_prices:
 ```
 
 Update these USD prices when stores change.
-Set `subscription: false` for apps without subscriptions. The homepage only shows
-“No subscriptions” when every listed app explicitly opts in.
+Set `subscription: false` for apps without subscriptions.
