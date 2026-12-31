@@ -7,11 +7,12 @@ description: Use one Magic Keyboard and Magic Trackpad with two Macs, even if th
 image: /assets/images/source/mds/appicon.webp
 platforms: [Mac]
 accent: "#7fc4ff"
-price: "$10+ · 30-day trial"
+trial_days: 30
+price: "From $10"
 subscription: false
 order: 4
 downloads:
-  - label: 30-day trial & pricing
+  - label: Try free for 30 days
     url: https://jangelsb.gumroad.com/l/liknbj
 privacy: /mds/privacy
 related: [agenda]

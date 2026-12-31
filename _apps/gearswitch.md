@@ -10,7 +10,8 @@ related: [mds, agenda]
 # Replace the placeholders and remove the comment markers before launch.
 # image: /assets/apps/gearswitch/icon.webp
 # hero_image: /assets/apps/gearswitch/mac.webp
-# price: "$XX · XX-day trial"
+# trial_days: 30
+# price: "$XX"
 # subscription: false
 # downloads:
 #   - label: Start free trial

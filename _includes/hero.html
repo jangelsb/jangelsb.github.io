@@ -17,8 +17,11 @@
     {% endif %}
     {% if product.price %}
       <div class="offer">
+        {% if include.featured and product.trial_days %}{{ product.trial_days }}-day free trial · {% endif %}
         {{ product.price_detail | default: product.price | escape }}
-        {% if product.subscription == false %} · No subscription{% endif %}
+        {% if product.subscription == false %}
+          {% if product.trial_days %} · One-time purchase{% elsif include.featured != true %} · No subscription{% endif %}
+        {% endif %}
       </div>
     {% endif %}
   </div>

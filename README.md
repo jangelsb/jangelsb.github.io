@@ -248,8 +248,8 @@ email_cta: "Watch the walkthrough"
 
 ## Pricing
 
-Set `price: "$9.99"` or `price: "Free"` for the card and product page. Include trial
-length in the label if available. Optional `price_detail` replaces that label in
+Set `price: "$9.99"` or `price: "Free"` for the card and product page. For a trial, add
+`trial_days: 30` and lead the download button label with the free trial. Optional `price_detail` replaces that label in
 the hero for platform-specific pricing. Update these USD prices when stores change.
 Set `subscription: false` for apps without subscriptions. The homepage only shows
 “No subscriptions” when every listed app explicitly opts in.

@@ -287,5 +287,7 @@ time { font-size: .95rem; color: var(--muted); }
 
 .card-top { display: flex; align-items: center; justify-content: space-between; gap: .5rem; width: 100%; flex-wrap: wrap; }
 .price { background: var(--bg); padding: .35rem .75rem; border-radius: 1rem; font-size: .875rem; font-weight: 600; }
+.trial-offer { display: grid; justify-items: end; gap: .25rem; }
+.trial-offer small { color: var(--muted); padding-right: .75rem; }
 .pricing-note { margin-top: .4rem; font-size: .95rem; }
 .offer { margin-top: 1rem; color: #e6f3f6; font-size: .9rem; }
