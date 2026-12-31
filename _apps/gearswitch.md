@@ -9,7 +9,7 @@ platforms: [Mac]
 image: /assets/apps/gearswitch/icon.png
 accent: "#68BCFF"
 order: 5
-related: [mds, agenda]
+related: [mds, review3]
 trial_days: 15
 price: "$5"
 subscription: false

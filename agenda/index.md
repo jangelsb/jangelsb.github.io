@@ -1,4 +1,4 @@
 ---
 layout: redirect
-location: /agenda.html
+location: /review3/
 ---

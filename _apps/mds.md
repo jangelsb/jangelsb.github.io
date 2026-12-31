@@ -15,7 +15,7 @@ downloads:
   - label: Try free for 30 days
     url: https://jangelsb.gumroad.com/l/liknbj
 privacy: /mds/privacy
-related: [agenda]
+related: [review3]
 links:
   - label: Change log
     url: https://sparkle.mds.jangelsb.dev/changelog.html

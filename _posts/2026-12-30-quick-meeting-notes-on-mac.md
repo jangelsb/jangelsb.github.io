@@ -1,14 +1,14 @@
 ---
 title: How I take quick meeting notes with review³ for Mac
 description: Keep a Markdown notepad beside your call, capture the decision and give yourself a reminder before you leave.
-apps: [agenda]
+apps: [review3]
 ---
 
 “Can you send me the new screenshots by Thursday?”
 
 That’s the moment I want a place to type. If I spend the next thirty seconds looking for the right document, I’ll miss what comes next.
 
-For me, [review³ for Mac](/agenda) is the best way to take quick notes during a meeting because I can keep a small notepad beside the call and my reminders close at hand.
+For me, [review³ for Mac](/review3/) is the best way to take quick notes during a meeting because I can keep a small notepad beside the call and my reminders close at hand.
 
 ## Give the meeting a corner of your screen
 

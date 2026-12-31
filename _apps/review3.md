@@ -1,10 +1,11 @@
 ---
 title: review³
+permalink: /review3/
 search_title: Task manager and to-do app for Apple Reminders
 seo:
   name: review3
 description: Plan your day with Apple Reminders, calendar events and notes in one place on iPhone, iPad and Mac.
-image: /assets/images/source/agenda/appicon.webp
+image: /assets/images/source/review3/appicon.webp
 platforms: [iPhone, iPad, Mac]
 accent: "#48d6c3"
 platform_prices:
@@ -20,7 +21,7 @@ maker_note: I wanted to see what I had to do alongside what was already on my ca
 workflow:
   example: Get groceries tomorrow at 9am
   detail: Type a reminder the way you’d say it. review³ highlights the date as you type.
-  image: /assets/images/source/agenda/2.webp
+  image: /assets/images/source/review3/2.webp
   alt: A grocery reminder with “tomorrow at 9am” highlighted in blue
 downloads:
   - label: Get for iPhone & iPad
@@ -28,7 +29,7 @@ downloads:
   - label: Get for Mac
     url: https://apps.apple.com/us/app/review-todo-list-planner/id6757779990
 # testflight: https://testflight.apple.com/join/7WqDJKum
-privacy: /agenda/privacy
+privacy: /review3/privacy
 related: [timer, calc]
 playlist: https://www.youtube.com/playlist?list=PLT51IQDxyTcA
 videos:

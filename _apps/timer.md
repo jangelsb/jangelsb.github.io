@@ -14,7 +14,7 @@ downloads:
   - label: View on the App Store
     url: https://apps.apple.com/us/app/re-timer-a-modern-timer/id1665280809
 privacy: /timer/privacy
-related: [agenda, calc]
+related: [review3, calc]
 videos:
   - { id: 752wFYT9B9c, label: "re:timer walkthrough" }
 screenshots:
