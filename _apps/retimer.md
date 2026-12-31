@@ -1,5 +1,6 @@
 ---
 title: re:timer
+permalink: /retimer/
 search_title: Multiple timers that sync across iPhone and iPad
 seo:
   name: re:timer
@@ -13,8 +14,8 @@ order: 2
 downloads:
   - label: View on the App Store
     url: https://apps.apple.com/us/app/re-timer-a-modern-timer/id1665280809
-privacy: /timer/privacy
-related: [review3, calc]
+privacy: /retimer/privacy
+related: [review3, nextcalc]
 videos:
   - { id: 752wFYT9B9c, label: "re:timer walkthrough" }
 screenshots:

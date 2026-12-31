@@ -1,4 +1,4 @@
 ---
 layout: redirect
-location: /calc.html
+location: /nextcalc/
 ---

@@ -88,7 +88,7 @@ it points to `launch`, so keep the title and description in that tool’s HTML c
 ## Optional fields
 
 Add any of these inside the same front matter block. See [review³](_apps/review3.md)
-for two stores and [re:timer](_apps/timer.md) for a demo.
+for two stores and [re:timer](_apps/retimer.md) for a demo.
 
 ```yaml
 image: /assets/apps/focus/icon.webp
@@ -105,7 +105,7 @@ playlist: https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID
 videos:
   - { id: "VIDEO_ID_01", label: "Focus on iPhone" }
   - { id: "VIDEO_ID_02", label: "Focus on Mac" }
-related: [review3, timer]
+related: [review3, retimer]
 privacy: /focus/privacy
 testflight: https://testflight.apple.com/join/YOUR_CODE
 ```
@@ -130,7 +130,7 @@ testflight: https://testflight.apple.com/join/YOUR_CODE
   copy or included apps.
 - **Privacy** — Create `focus/privacy.md` with `layout: privacy`, `app: focus` and
   `title: Focus privacy policy` in its front matter, then write the actual policy.
-  Copy [the folder redirect](calc/index.md) to `focus/index.md` and change its location to `/focus.html` so `/focus/` works too.
+  Copy [the folder redirect](mds/index.md) to `focus/index.md` and change its location to `/focus.html` so `/focus/` works too.
   The `privacy` field links to a page you provide. Never assume another app’s policy applies.
 
 ## Preview and verify
@@ -189,7 +189,7 @@ Here's how I set up [Magic Device Switch](/mds).
 [Watch on YouTube](https://www.youtube.com/watch?v=qW9lVXVLDR8)
 ```
 
-- Use `apps: [review3, timer]` to generate product cards and link back from those
+- Use `apps: [review3, retimer]` to generate product cards and link back from those
   apps’ pages. Use filenames without extensions. Omit `apps` for general posts.
   Unlisted apps are omitted from automatic cards. Check manual links separately.
 - Repeat the YouTube include on its own line for each embed. A normal Markdown

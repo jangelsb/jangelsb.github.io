@@ -1,4 +1,4 @@
 ---
 layout: redirect
-location: /timer
+location: /retimer/
 ---

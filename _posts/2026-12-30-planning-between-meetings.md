@@ -1,7 +1,7 @@
 ---
 title: What fits between two meetings?
 description: Use review³ to find a gap in your calendar and re:timer to leave a few minutes to spare.
-apps: [review3, timer]
+apps: [review3, retimer]
 ---
 
 Your next meeting starts in 25 minutes. You could open your inbox, but there’s a better use for that gap if you’ve been putting off a small task.
@@ -14,4 +14,4 @@ Open [review³](/review3/) and look at the countdown to your next event. Scan th
 
 ## Leave time to switch gears
 
-Set a 20-minute timer in [re:timer](/timer). When it ends, you still have five minutes to grab water and open the meeting link. If the task needs more time, drag it to another gap in review³ while you still remember where you left off.
+Set a 20-minute timer in [re:timer](/retimer/). When it ends, you still have five minutes to grab water and open the meeting link. If the task needs more time, drag it to another gap in review³ while you still remember where you left off.

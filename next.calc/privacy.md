@@ -1,4 +1,4 @@
 ---
 layout: redirect
-location: /calc/privacy
+location: /nextcalc/privacy
 ---

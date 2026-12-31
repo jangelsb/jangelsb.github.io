@@ -1,5 +1,6 @@
 ---
 title: next.calc
+permalink: /nextcalc/
 search_title: iPhone and iPad calculator with editable history
 seo:
   name: next.calc
@@ -14,8 +15,8 @@ order: 3
 downloads:
   - label: View on the App Store
     url: https://apps.apple.com/us/app/next-calc/id1470313161
-privacy: /calc/privacy
-related: [mortgage, timer]
+privacy: /nextcalc/privacy
+related: [mortgage, retimer]
 links:
   - label: Feature Requests
     url: https://github.com/jangelsb/next.calc-issues/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement+sort%3Areactions-%2B1-desc

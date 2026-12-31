@@ -10,5 +10,5 @@ accent: "#75caaa"
 order: 5
 symbol: "%"
 launch: /mcalc/
-related: [calc]
+related: [nextcalc]
 ---
