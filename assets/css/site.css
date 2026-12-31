@@ -38,6 +38,7 @@
 [hidden] { display: none !important; }
 body { max-width: 1184px; margin: auto; padding: 0 24px; background: var(--bg); color: var(--ink); }
 h1, h2, h3, p { margin: 0; }
+h1, h2, h3, .brand { letter-spacing: -.025em; }
 h1, h2, h3 {
   overflow-wrap: anywhere;
   line-height: 1.1;
