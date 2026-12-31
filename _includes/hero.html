@@ -3,7 +3,7 @@
          style="--accent: {{ product.accent | default: '#48d6c3' }}">
   <div class="intro">
     {% if include.spotlight %}
-      {% if product.hero_screenshot or product.hero_image or product.hero_phones %}
+      {% if product.hero_image or product.hero_phones %}
         {% include icon.html app=product %}
       {% endif %}
       <h2 id="banner-title">{{ product.title | escape }}</h2>
@@ -28,12 +28,8 @@
       {% endif %}
     {% endif %}
   </div>
-  <div class="art{% if product.hero_screenshot %} art-screenshot{% endif %}">
-    {% if product.hero_screenshot %}
-      <div class="screenshot-frame{% if product.hero_screenshot.preframed %} screenshot-preframed{% endif %}">
-        <img src="{{ product.hero_screenshot.image | escape }}" alt="{{ product.hero_screenshot.alt | escape }}">
-      </div>
-    {% elsif product.hero_image %}
+  <div class="art">
+    {% if product.hero_image %}
       <img class="hero-image" src="{{ product.hero_image | escape }}" alt="">
     {% elsif product.hero_phones %}
       {% assign folder = product.image | split: '/' | pop | join: '/' %}

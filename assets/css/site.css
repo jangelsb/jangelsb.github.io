@@ -122,33 +122,13 @@ footer span { margin-right: auto; }
 .hero-image { width: 92%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 16px 24px #0005); }
 .art > .icon { width: 48%; font-size: clamp(5rem, 12vw, 12rem); rotate: 9deg; box-shadow: 0 30px 60px #0005; }
 
-.screenshot-frame {
-  position: relative;
-  width: clamp(160px, 19vw, 210px);
-  aspect-ratio: .49;
-  overflow: hidden;
-  background: #050708;
-  border: 1px solid #ffffff40;
-  border-radius: 16% / 8%;
-  box-shadow: 0 18px 44px #0006;
-}
-.screenshot-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.screenshot-preframed img {
-  position: absolute;
-  top: -21%;
-  left: -9.5%;
-  width: 119%;
-  height: auto;
-}
-.art-screenshot { padding: 1.75rem 1.25rem; }
-
 .spotlight { border-radius: 24px; }
 .spotlight .intro { padding: clamp(1.25rem, 3.5vw, 2.5rem); }
 .spotlight .icon { width: 56px; font-size: 1.7rem; box-shadow: none; }
 .spotlight h2 { margin-top: .65rem; font-size: clamp(2.4rem, 5vw, 3.5rem); }
 .spotlight p { margin: .5rem 0 1rem; font-size: 1rem; }
 .spotlight .button { border-radius: 10px; }
-.spotlight .screenshot-frame { width: clamp(112px, 13vw, 148px); }
+.spotlight .art > .icon { width: min(48%, 160px); font-size: clamp(2.5rem, 7vw, 5.5rem); }
 
 /* Legacy two-phone artwork. */
 .phone {
@@ -168,7 +148,7 @@ footer span { margin-right: auto; }
 .phone + .phone { top: 25%; left: 48%; rotate: 10deg; z-index: 0; }
 @supports (animation-timeline: scroll()) {
   @media (prefers-reduced-motion: no-preference) {
-    .phone, .art > .icon, .hero-image {
+    .phone, .hero-image {
       animation: drift linear both;
       animation-timeline: scroll();
       animation-range: 0 600px;
@@ -193,6 +173,8 @@ button[aria-pressed=true] { background: var(--ink); color: var(--bg); }
   border-radius: 24px;
 }
 .card { display: flex; flex-direction: column; align-items: start; gap: .75rem; }
+#apps .grid { position: relative; align-content: start; }
+.catalog-card-exit { position: absolute; pointer-events: none; }
 .card h3 { margin-top: .65rem; }
 .meta { margin-top: auto; width: 100%; padding-top: 1rem; font-size: .85rem; color: var(--muted); gap: .5rem; }
 .meta strong { color: var(--ink); }
@@ -226,10 +208,9 @@ button[aria-pressed=true] { background: var(--ink); color: var(--bg); }
   .intro .icon { width: 60px; }
   .art { width: min(90%, 420px); margin: auto; aspect-ratio: 1.45; }
   .art > .icon { width: 37%; }
-  .art-screenshot { aspect-ratio: auto; padding: 1.5rem 0; }
-  .spotlight:has(.art-screenshot) { grid-template-columns: minmax(0, 1fr) auto; }
-  .spotlight .art-screenshot { width: auto; padding: 1rem 1rem 1rem 0; }
-  .spotlight .screenshot-frame { width: clamp(80px, 23vw, 112px); }
+  .spotlight { grid-template-columns: minmax(0, 1fr) minmax(76px, 34%); }
+  .spotlight .art { width: 100%; aspect-ratio: auto; padding-right: 1rem; }
+  .spotlight .art > .icon { width: 86%; }
   .spotlight h2 { font-size: clamp(2rem, 8.5vw, 2.4rem); }
   .spotlight .button { padding-inline: .9rem; }
   .phone { top: 15%; }
@@ -354,21 +335,21 @@ time { font-size: .95rem; color: var(--muted); }
 .post pre { overflow: auto; }
 .post .youtube { margin-block: 2rem; }
 
-/* Page entrances and catalog transitions */
+/* Page entrances */
 @keyframes settle {
   from { opacity: .8; translate: 0 6px; }
   to { opacity: 1; translate: 0 0; }
 }
 
+@keyframes icon-arrival {
+  from { rotate: 0deg; }
+  68% { rotate: 12deg; }
+  to { rotate: 9deg; }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   main { animation: settle .28s ease-out; }
-  .layout-home::view-transition { pointer-events: none; }
-  .layout-home::view-transition-old(root) { display: none; }
-  .layout-home::view-transition-new(root) { animation: none; }
-  .layout-home::view-transition-group(*) {
-    animation-duration: .22s;
-    animation-timing-function: cubic-bezier(.2, .75, .3, 1);
-  }
+  .hero .art > .icon { animation: icon-arrival .52s ease-out; }
   .prose summary::after { transition: transform .24s ease-in-out; }
   .button, .filters button { transition: background-color .18s, color .18s, scale .15s; }
   .button:active, .filters button:active { scale: .97; }

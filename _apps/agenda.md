@@ -16,10 +16,6 @@ subscription: false
 order: 1
 featured: true
 featured_note: Here’s a closer look at review³, my daily planner for Apple Reminders.
-hero_screenshot:
-  image: /assets/images/source/agenda/1.webp
-  alt: The review³ daily agenda showing calendar events and reminders together
-  preframed: true
 maker_note: I wanted to see what I had to do alongside what was already on my calendar. I built review³ around the reminders I already use.
 workflow:
   example: Get groceries tomorrow at 9am

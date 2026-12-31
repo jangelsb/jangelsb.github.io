@@ -51,11 +51,8 @@ For example, [Magic Device Switch](_apps/mds.md) controls the Mac app, and
 
 For a Mac app, set `platforms: [Mac]` and use the Mac App Store, Gumroad or a direct
 download in `downloads`. A single app can list multiple platforms and buttons.
-Product pages and the homepage spotlight use the same banner. Set
-`hero_screenshot.image` and `hero_screenshot.alt` for a single portrait screenshot
-in a phone frame. Use `preframed: true` inside `hero_screenshot` for App Store artwork
-that already uses the same phone frame and caption layout as review³. A wide
-`hero_image` is also supported. The banner uses the app icon by default.
+Product pages and the homepage spotlight use the same banner. The banner uses
+the app icon by default and accepts a wide `hero_image` when you provide one.
 
 An unlisted page stays public at its original URL. It disappears from the homepage,
 recommendations and sitemap. A bundle is hidden if any member is unlisted.
