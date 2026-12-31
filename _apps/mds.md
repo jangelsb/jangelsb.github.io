@@ -8,7 +8,7 @@ image: /assets/images/source/mds/appicon.webp
 platforms: [Mac]
 accent: "#7fc4ff"
 trial_days: 30
-price: "From $10"
+price: "$10"
 subscription: false
 order: 4
 downloads:

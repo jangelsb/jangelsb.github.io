@@ -1,0 +1,5 @@
+{% for tier in include.app.platform_prices %}
+  <span class="platform-price" data-price-for="{{ tier.platforms | join: '|' | escape }}">
+    <span>{{ tier.platforms | join: ' & ' | escape }}</span> {{ tier.price | escape }}
+  </span>
+{% endfor %}
