@@ -6,7 +6,7 @@
     {% if include.app.trial_days %}
       <div class="trial-offer">
         <span class="price">{{ include.app.trial_days }}-day free trial</span>
-        {% if include.app.price %}<small>{{ include.app.price | escape }}{% if include.app.subscription == false %} once{% endif %}</small>{% endif %}
+        {% if include.app.price %}<small>{{ include.app.price | escape }}{% if include.app.subscription == false %} one-time{% endif %}</small>{% endif %}
       </div>
     {% elsif include.app.platform_prices %}
       <div class="platform-prices">{% include prices.html app=include.app %}</div>
