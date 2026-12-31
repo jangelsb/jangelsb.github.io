@@ -24,7 +24,7 @@
           {{ product.price_detail | default: product.price | escape }}
         {% endif %}
         {% if product.subscription == false %}
-          {% if product.trial_days %} one-time{% elsif include.featured != true %} · No subscription{% endif %}
+          {% if product.trial_days %} once{% elsif include.featured != true %} · No subscription{% endif %}
         {% endif %}
       </div>
     {% endif %}
