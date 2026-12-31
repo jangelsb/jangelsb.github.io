@@ -1,15 +1,15 @@
 @font-face {
-  font-family: "Playfair Display";
-  src: url("/assets/fonts/playfair-display/PlayfairDisplay.ttf") format("truetype");
+  font-family: Inter;
+  src: url("/assets/fonts/inter/InterVariable.woff2") format("woff2");
   font-style: normal;
-  font-weight: 400 900;
+  font-weight: 100 900;
   font-display: swap;
 }
 @font-face {
-  font-family: "Playfair Display";
-  src: url("/assets/fonts/playfair-display/PlayfairDisplay-Italic.ttf") format("truetype");
+  font-family: Inter;
+  src: url("/assets/fonts/inter/InterVariable-Italic.woff2") format("woff2");
   font-style: italic;
-  font-weight: 400 900;
+  font-weight: 100 900;
   font-display: swap;
 }
 :root {
@@ -22,7 +22,7 @@
   --accent: #48d6c3;
   --link: #116b65;
   --gap: clamp(20px, 3vw, 36px);
-  font: 100%/1.55 "Playfair Display", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font: 100%/1.55 Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
