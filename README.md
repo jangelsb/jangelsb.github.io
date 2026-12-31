@@ -33,6 +33,18 @@ Without artwork the site uses the first two letters of the title. For an unrelea
 `published: false` above the closing `---` to omit it from the build.
 Files in a public repository and static assets can still be read.
 
+## Customize the homepage banner
+
+Edit the fields between the first two `---` lines in the featured app’s Markdown
+file. The current banner comes from [`_apps/agenda.md`](_apps/agenda.md).
+
+| To change | Edit |
+| --- | --- |
+| “Here’s a closer look…” | Set `featured_note: "Your new homepage copy."` or delete it to use `description`. |
+| Which app is featured | Remove `featured: true` from the current app and add it to another listed app. |
+| The app name, icon, or banner accent | Edit `title`, `image`, or `accent`. These fields also affect the app page. |
+| The text above the banner | Edit `intro_heading` or `intro` in [`index.html`](index.html). |
+
 ## Update an existing app
 
 Edit the settings between the first two `---` lines in its `_apps/*.md` file.

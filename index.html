@@ -35,4 +35,4 @@ intro: I make apps for iPhone, iPad, and Mac.
   {% capture projects %}{% include projects.md %}{% endcapture %}
   {{ projects | markdownify }}
 </section>
-<script src="/assets/scripts/catalog.js" type="module"></script>
+<script src="/assets/scripts/catalog.js?v={{ site.time | date: '%s' }}" type="module"></script>
