@@ -7,6 +7,9 @@ description: Plan your day with Apple Reminders, calendar events and notes in on
 image: /assets/images/source/agenda/appicon.webp
 platforms: [iPhone, iPad, Mac]
 accent: "#48d6c3"
+price: "From $4.99"
+subscription: false
+price_detail: "iPhone & iPad $4.99 · Mac $9.99"
 order: 1
 featured: true
 hero_phones: true

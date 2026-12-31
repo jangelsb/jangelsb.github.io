@@ -15,6 +15,12 @@
     {% else %}
       {% include downloads.html app=product %}
     {% endif %}
+    {% if product.price %}
+      <div class="offer">
+        {{ product.price_detail | default: product.price | escape }}
+        {% if product.subscription == false %} · No subscription{% endif %}
+      </div>
+    {% endif %}
   </div>
   <div class="art" aria-hidden="true">
     {% if product.hero_image %}

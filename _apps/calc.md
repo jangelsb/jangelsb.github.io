@@ -7,6 +7,9 @@ description: Edit calculations like text, see answers as you type and save the s
 image: /assets/images/source/nextcalc/appicon.webp
 platforms: [iPhone, iPad]
 accent: "#ff9f46"
+price: "Free"
+subscription: false
+price_detail: "Free · Optional tips"
 order: 3
 downloads:
   - label: View on the App Store

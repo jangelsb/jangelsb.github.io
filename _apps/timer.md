@@ -7,6 +7,8 @@ description: Run multiple timers and keep them in sync across devices with Apple
 image: /assets/images/source/retimer/appicon.webp
 platforms: [iPhone, iPad]
 accent: "#92a8f8"
+price: "$1.99"
+subscription: false
 order: 2
 downloads:
   - label: View on the App Store

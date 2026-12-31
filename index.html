@@ -9,7 +9,11 @@ title: Apps for iPhone, iPad, Mac and the web
 <section id="apps">
   <span id="portfolio"></span>
   <div class="catalog-heading">
-    {% if featured %}<h2>All apps</h2>{% else %}<h1>All apps</h1>{% endif %}
+    <div>
+      {% if featured %}<h2>All apps</h2>{% else %}<h1>All apps</h1>{% endif %}
+      {% assign standalone = apps | where_exp: 'app', 'app.subscription == false' %}
+      <p class="pricing-note">{% if standalone.size == apps.size and apps.size > 0 %}No subscriptions. {% endif %}Prices in USD.</p>
+    </div>
     <div class="filters" role="group" aria-label="Filter by platform" hidden>
       <button aria-pressed="true" data-filter="">All</button>
       {% assign platforms = apps | map: 'platforms' | uniq %}
