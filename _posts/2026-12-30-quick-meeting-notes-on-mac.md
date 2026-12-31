@@ -18,13 +18,13 @@ Here’s what that might look like halfway through a design review.
 
 > **Mac launch · Design review**
 >
-> **Decided** — Lead with the floating window in the first screenshot.
+> **Decided** - Lead with the floating window in the first screenshot.
 >
-> **Josh** — Send two revised screenshots to Sam by Thursday.
+> **Josh** - Send two revised screenshots to Sam by Thursday.
 >
-> **Sam** — Check the captions before Friday’s release.
+> **Sam** - Check the captions before Friday’s release.
 >
-> **Still open** — Do we need a separate dark mode example?
+> **Still open** - Do we need a separate dark mode example?
 
 If someone changes their mind ten minutes later, I edit the decision at the top. That saves me from reading the whole conversation again on Friday.
 

@@ -2,7 +2,7 @@
 title: review³
 search_title: Task manager and to-do app for Apple Reminders
 seo:
-  name: review³
+  name: review3
 description: Plan your day with Apple Reminders, calendar events and notes in one place on iPhone, iPad and Mac.
 image: /assets/images/source/agenda/appicon.webp
 platforms: [iPhone, iPad, Mac]
@@ -21,7 +21,7 @@ downloads:
     url: https://apps.apple.com/us/app/review-todo-list-planner/id6755032328
   - label: Get for Mac
     url: https://apps.apple.com/us/app/review-todo-list-planner/id6757779990
-testflight: https://testflight.apple.com/join/7WqDJKum
+# testflight: https://testflight.apple.com/join/7WqDJKum
 privacy: /agenda/privacy
 related: [timer, calc]
 playlist: https://www.youtube.com/playlist?list=PLT51IQDxyTcA
