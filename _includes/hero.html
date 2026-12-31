@@ -1,30 +1,20 @@
 {% assign product = include.app %}
 <section class="hero" style="--accent: {{ product.accent | default: '#48d6c3' }}">
   <div class="intro">
-    <div class="eyebrow">
-      {% if include.featured %}✦ Featured app{% else %}{{ product.platforms | join: ' · ' | escape }}{% endif %}
-    </div>
+    <div class="eyebrow">{{ product.platforms | join: ' · ' | escape }}</div>
     {% if product.hero_phones or product.hero_image %}{% include icon.html app=product %}{% endif %}
     <h1>{{ product.title | escape }}</h1>
     <p>{{ product.description | escape }}</p>
-    {% if include.featured %}
-      <div class="actions">
-        <a href="{{ product.url }}" class="button">Explore {{ product.title | escape }} →</a>
-        <a href="#apps">All apps ↓</a>
-      </div>
-    {% else %}
-      {% include downloads.html app=product %}
-    {% endif %}
+    {% include downloads.html app=product %}
     {% if product.price or product.platform_prices %}
       <div class="offer">
-        {% if include.featured and product.trial_days %}{{ product.trial_days }}-day free trial · {% endif %}
         {% if product.platform_prices %}
           {% include prices.html app=product %}
         {% else %}
           {{ product.price_detail | default: product.price | escape }}
         {% endif %}
         {% if product.subscription == false %}
-          {% if product.trial_days %} one-time{% elsif include.featured != true %} · No subscription{% endif %}
+          {% if product.trial_days %} one-time{% else %} · No subscription{% endif %}
         {% endif %}
       </div>
     {% endif %}

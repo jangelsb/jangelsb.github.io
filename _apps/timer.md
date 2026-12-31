@@ -16,7 +16,7 @@ downloads:
 privacy: /timer/privacy
 related: [agenda, calc]
 videos:
-  - { id: 752wFYT9B9c, label: re:timer walkthrough }
+  - { id: 752wFYT9B9c, label: "re:timer walkthrough" }
 screenshots:
   - { file: 3.webp, alt: Lunch timer with a circular countdown }
   - { file: 4.webp, alt: List of active and saved timers }

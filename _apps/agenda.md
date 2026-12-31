@@ -15,7 +15,13 @@ platform_prices:
 subscription: false
 order: 1
 featured: true
-hero_phones: true
+featured_note: Here’s a closer look at review³, my daily planner for Apple Reminders.
+maker_note: I wanted to see what I had to do alongside what was already on my calendar. I built review³ around the reminders I already use.
+workflow:
+  example: Get groceries tomorrow at 9am
+  detail: Type a reminder the way you’d say it. review³ highlights the date as you type.
+  image: /assets/images/source/agenda/2.webp
+  alt: A grocery reminder with “tomorrow at 9am” highlighted in blue
 downloads:
   - label: Get for iPhone & iPad
     url: https://apps.apple.com/us/app/review-todo-list-planner/id6755032328

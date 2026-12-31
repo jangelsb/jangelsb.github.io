@@ -18,6 +18,7 @@
   <p>{{ include.app.description | escape }}</p>
   <div class="meta">
     <span>{{ include.app.platforms | join: ' · ' | escape }}</span>
-    <strong>{% if include.app.launch %}Open app ↗{% else %}Explore →{% endif %}</strong>
+    {% if include.app.launch %}<strong>Open app ↗</strong>
+    {% elsif include.catalog != true %}<strong>Explore →</strong>{% endif %}
   </div>
 </a>

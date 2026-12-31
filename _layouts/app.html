@@ -2,7 +2,32 @@
 layout: default
 ---
 <article style="--accent: {{ page.accent | default: '#48d6c3' }}">
-  {% include hero.html app=page %}
+  {% if page.workflow %}
+    <section class="workflow" aria-labelledby="app-title">
+      <div class="workflow-intro">
+        {% include icon.html app=page %}
+        <h1 id="app-title">{{ page.title | escape }}</h1>
+        <p>{{ page.description | escape }}</p>
+        {% include downloads.html app=page %}
+        <p class="offer">
+          {% if page.platform_prices %}{% include prices.html app=page %}{% else %}{{ page.price_detail | default: page.price | escape }}{% endif %}
+          {% if page.subscription == false %} · No subscription{% endif %}
+        </p>
+      </div>
+      <figure class="workflow-example">
+        <img src="{{ page.workflow.image | escape }}" alt="{{ page.workflow.alt | escape }}">
+        <figcaption>
+          <strong>“{{ page.workflow.example | escape }}”</strong>
+          <p>{{ page.workflow.detail | escape }}</p>
+        </figcaption>
+      </figure>
+    </section>
+    {% if page.maker_note %}
+      <p class="maker-note">{{ page.maker_note | escape }} <span>— Josh</span></p>
+    {% endif %}
+  {% else %}
+    {% include hero.html app=page %}
+  {% endif %}
 
   {% if page.videos.size > 0 or page.playlist %}
     <div class="demos">

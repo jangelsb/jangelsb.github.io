@@ -45,11 +45,12 @@ For example, [Magic Device Switch](_apps/mds.md) controls the Mac app, and
 | Hide a listing | Add `unlisted: true`. Remove it to restore the listing. |
 | Add a beta invite under Support | Add `testflight: https://testflight.apple.com/join/YOUR_CODE`. Delete the line to remove it. |
 | Make TestFlight the main action | Put the invite in `downloads` with a “Join TestFlight” label instead. |
-| Change the hero artwork | Set `hero_image: /assets/apps/focus/mac.webp` to a wide screenshot or transparent cutout. |
+| Change the product hero artwork | Set `hero_image: /assets/apps/focus/mac.webp` to a wide screenshot or transparent cutout. |
 
 For a Mac app, set `platforms: [Mac]` and use the Mac App Store, Gumroad or a direct
 download in `downloads`. A single app can list multiple platforms and buttons.
-`hero_image` displays the whole image on the product page and when featured.
+`hero_image` displays the whole image on the product page. The homepage spotlight
+uses the first screenshot, falling back to `hero_image` when no screenshot is set.
 It takes precedence over `hero_phones`. Remove both settings to show the tilted icon.
 
 An unlisted page stays public at its original URL. It disappears from the homepage,
