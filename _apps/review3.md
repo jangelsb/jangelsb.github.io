@@ -47,6 +47,10 @@ screenshots:
 
 See your reminders and events side by side or in one timeline. Check the countdown to your next task to see what fits before it starts, or zoom out to find time later in the week.
 
+## Your schedule, right in your menu bar
+
+On Mac, open review³ from the menu bar to check what’s next or capture a thought. Drag the top of the window to keep your schedule floating alongside your work. You can also set a global keyboard shortcut to open review³ from anywhere on your Mac.
+
 ## Capture a thought in seconds
 
 Type “Call the dentist next Tuesday at 10am” and press Return with the cursor on the highlighted date. review³ understands dates in English, French, German, Italian and Chinese. Type `#` to pick a tag or jot down a longer thought in the Markdown notepad.
@@ -73,6 +77,7 @@ Drag a reminder to another day and keep its time, or pick Next Monday to see the
 * ⌘N to create a new item
 * ⌘T to jump to today
 * ⌘F to search
+* ⌘P to open the preset picker on Mac
 * ⌘S / ⌘⏎ to save
 * ⌘D to change the date
 * ⌘L to change the list
