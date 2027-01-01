@@ -4,7 +4,7 @@ permalink: /review3/
 search_title: Task manager and to-do app for Apple Reminders
 seo:
   name: review3
-description: Plan your day with Apple Reminders, calendar events and notes in one place on iPhone, iPad and Mac.
+description: Your life at a glance. See your Apple Reminders and calendar events together, plan your week and look back at what you’ve done.
 image: /assets/images/source/review3/appicon.webp
 platforms: [iPhone, iPad, Mac]
 accent: "#48d6c3"
@@ -16,7 +16,7 @@ platform_prices:
 subscription: false
 order: 1
 featured: true
-featured_note: Here’s a closer look at review³, my daily planner for Apple Reminders.
+featured_note: Your life at a glance. Plan your day with Apple Reminders and calendar events in one place.
 maker_note: I wanted to see what I had to do alongside what was already on my calendar. I built review³ around the reminders I already use.
 workflow:
   example: Get groceries tomorrow at 9am
@@ -42,31 +42,44 @@ screenshots:
   - { file: 4.webp, alt: Monthly overview with busy days highlighted }
 ---
 
-## What’s the best Apple Reminders app for planning your week?
+## Plan your week around your calendar
 {: #a-clearer-week}
 
-If you already keep your to-do list in Apple Reminders, review³ lets you plan around your calendar without moving your tasks. See reminders and events side by side or in one timeline.
+See your reminders and events side by side or in one timeline. Check the countdown to your next task to see what fits before it starts, or zoom out to find time later in the week.
 
-Check the countdown to your next meeting to see what fits before it starts. For longer tasks, zoom out to find time later in the week or month.
+## Capture a thought in seconds
 
-## Capture a task in seconds
+Type “Call the dentist next Tuesday at 10am” and press Return with the cursor on the highlighted date. review³ understands dates in English, French, German, Italian and Chinese. Type `#` to pick a tag or jot down a longer thought in the Markdown notepad.
 
-Type a date in English and press Return with the cursor on the highlighted date. Add details in Markdown, drag tasks to reschedule them, or swipe left and down to select several at once. You can always open a task in Apple Reminders.
+## From work to home in a tap
+
+Choose which calendars and reminder lists belong in each preset. Give your Work and Home widgets different presets, then tap the + button on either widget to add a reminder right where it belongs.
+
+## Find it, even after it’s done
+
+When did you last change the water filter? Search your completed reminders to find out. You can filter searches by tag, reminder list or calendar. Switch presets without losing your search or filters.
+
+## Plans change. Your schedule can too.
+
+Drag a reminder to another day and keep its time, or pick Next Monday to see the exact date before you move it. If a meeting runs late, select the rest of your afternoon’s tasks and shift them all by 30 minutes with the Selection Time Slider.
 
 <details markdown="1">
 <summary>Keyboard shortcuts</summary>
 
 * ↑ / ↓ to navigate
 * ← / → / ⏎ to collapse sections
-* ⏎ to open items
+* ⏎ to open an item
 * ⎋ to close without saving
-* ⌘ + s / ⌘ + ⏎ to save
-* ⌘ + d to change date
-* ⌘ + l to change list
-* ⌘ + k to complete / uncomplete
-* [space] on focused item to select / unselect
-* shift ↑ / ↓ to select the item above or below
-* [delete] when selected or focused to delete
-* ⌘ + n to create a new item
+* ⌘N to create a new item
+* ⌘T to jump to today
+* ⌘F to search
+* ⌘S / ⌘⏎ to save
+* ⌘D to change the date
+* ⌘L to change the list
+* ⌘E to edit tags
+* ⌘K to mark an item as complete or incomplete
+* Space to select or deselect the focused item
+* Shift + ↑ / ↓ to select the item above or below
+* Delete to delete selected or focused items
 
 </details>

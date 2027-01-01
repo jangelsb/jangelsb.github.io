@@ -11,3 +11,40 @@
 - question: How do I select several tasks on my iPhone?
   answer: |
     Swipe left on a task, then down across the other tasks you want to select.
+
+- question: Can I reschedule several reminders at once?
+  answer: |
+    Yes. Select the reminders, then use the Selection Time Slider to move
+    them all earlier or later by the same number of minutes.
+
+- question: Can I separate my work and personal schedules?
+  answer: |
+    Yes. Create a preset for each schedule and choose the calendars and
+    reminder lists to include. Choose “Last used in preset” to have each
+    preset remember the last list you used there.
+
+- question: Can I use review³ with widgets?
+  answer: |
+    Yes. On iPhone, add widgets to your Home Screen, Lock Screen or Control
+    Center. Tap a widget to open its preset in review³.
+
+- question: How far back can I see completed reminders?
+  answer: |
+    Choose the past week, the past month or all time. You can search
+    completed reminders just like open ones.
+
+- question: Does review³ support Markdown and subtasks?
+  answer: |
+    Yes. Type `[]` followed by a space to start a checklist, then tap a
+    checkbox to mark a subtask as complete. You can also use headings,
+    bold, italics, bulleted and numbered lists, and code blocks.
+
+- question: What languages does review³ support?
+  answer: |
+    The app is available in English, French, German, Italian and Simplified Chinese.
+
+- question: Can I enter dates in natural language?
+  answer: |
+    Yes. Type a phrase like “next Monday at 9am” or enter a date range for
+    a calendar event. Date recognition supports English, French, German,
+    Italian and Chinese, with basic support for several other languages.
