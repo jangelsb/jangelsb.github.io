@@ -17,8 +17,12 @@ I personally use Stage Manager and I always want to move windows in unique spots
 GearSwitch makes this super easy:
 
 - Set your window up where you want it. 
-- Open GearSwitch and save the layout: hold the right-click and drag to the save layout action. 
-- Next time you want a window in that spot, open GearSwitch and select the preset. 
+- Open GearSwitch
+- Select the save the layout action
+
+Next time you want a window in that spot:
+- Open GearSwitch
+- Select the preset
 - Boom, done.
 
 Pro tip: GearSwitch remembers layouts separately for each display, so your MacBook screen and your external monitor each have their own presets.
