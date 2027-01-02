@@ -15,7 +15,7 @@ platform_prices:
     price: "$9.99"
 subscription: false
 order: 1
-featured: true
+featured: false
 featured_note: Your life at a glance. Plan your day with Apple Reminders and calendar events in one place.
 maker_note: I love Things and Sorted³ but wished they worked with Apple Reminders, thus review³ was born.
 workflow:
