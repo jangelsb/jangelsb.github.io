@@ -17,11 +17,11 @@ downloads:
     url: https://apps.apple.com/us/app/next-calc/id1470313161
 privacy: /nextcalc/privacy
 related: [mortgage, retimer]
-links:
-  - label: Feature Requests
-    url: https://github.com/jangelsb/next.calc-issues/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement+sort%3Areactions-%2B1-desc
-  - label: Known Bugs
-    url: https://github.com/jangelsb/next.calc-issues/issues?q=is%3Aopen+is%3Aissue+label%3Abug+sort%3Areactions-%2B1-desc
+# links:
+#   - label: Feature Requests
+#     url: https://github.com/jangelsb/next.calc-issues/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement+sort%3Areactions-%2B1-desc
+#   - label: Known Bugs
+#     url: https://github.com/jangelsb/next.calc-issues/issues?q=is%3Aopen+is%3Aissue+label%3Abug+sort%3Areactions-%2B1-desc
 screenshots:
   - { file: 1.webp, alt: Calculator keyboard and an editable expression }
   - { file: 2.webp, alt: One-handed keypad layout }
