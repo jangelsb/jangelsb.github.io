@@ -1,0 +1,11 @@
+- question: What translations does it support?
+  answer: |
+    As of 2027-01-01 it supports KJV, WEB, and BSB.
+
+- question: Are the Bible translations offline?
+  answer: |
+    Yes. The translations are fully offline, even on the Apple Watch!
+
+- question: Does it support iCloud?
+  answer: |
+    Yes. Your active Bookmarks sync across devices automatically. When you open the app, it will sync automatically. 
