@@ -12,13 +12,11 @@ email_cta: "Check out GearSwitch"
 
 Inspired by my Better Touch Tool preset, [Mouse Window Menu](https://community.folivora.ai/t/mouse-window-menu-mwm-window-management-via-floating-menu/33055), I started thinking, what if this interaction could do even more? And that little idea grew into [GearSwitch](/gearswitch.html)!
 
-I personally use Stage Manager and I always want to move windows in unique spots for variious reasons: I am sharing my screen and needs notes, I like to show recent apps, I want to see my widgets, I need to make room for presistent notifications, etc. GearSwitch makes this super easy, you can even do it in a single gesture!
+I personally use Stage Manager and I always want to move windows in unique spots for variious reasons: I am sharing my screen and need notes, I want to see my recent apps, I want to see my widgets, I need to make room for presistent notifications, etc. GearSwitch makes this super easy, you can even do it in a single gesture!
 
-Hold the right mouse button and a circular menu pops up under your cursor. Keep holding, move over an app or a window layout, then release to select it. 
+Set your window up where you want it. Open GearSwitch and save the layout: hold the right-click and drag to the save layout action. Next time you want a window in that spot, open GearSwitch and select the preset. Boom.  
 
-Hold. Drag. Release.
-
-Say you like keeping your notes in a narrow window beside your browser. Set the notes window up once and save its position. Next time you want an app in that location, hold right-click over the window and choose your saved layout, boom. GearSwitch remembers layouts separately for each display, so your MacBook screen and your desk monitor can each have their own presets.
+Pro tip: GearSwitch remembers layouts separately for each display, so your MacBook screen and your external monitor each have their own presets.
 
 {% if page.youtube_id %}
 ## See it in action
@@ -31,4 +29,4 @@ GearSwitch is available for Mac with a [free 15-day trial](https://jangelsb.gumr
 
 Thanks for giving it a try. I hope you enjoy & God bless!
 
-Josh
+- Josh

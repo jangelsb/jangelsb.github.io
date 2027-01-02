@@ -19,10 +19,10 @@ featured: true
 featured_note: Your life at a glance. Plan your day with Apple Reminders and calendar events in one place.
 maker_note: I love Things and Sorted³ but wished they worked with Apple Reminders, thus review³ was born.
 workflow:
-  example: Get groceries tomorrow at 9am
+  example: Get groceries tomorrow at 6 pm
   detail: Type a reminder the way you’d say it. review³ highlights the date as you type.
-  image: /assets/images/source/review3/2.webp
-  alt: A grocery reminder with “tomorrow at 9am” highlighted in blue
+  image: /assets/images/source/review3/create-tasks.webp
+  alt: A grocery reminder with “tomorrow at 6 pm” highlighted in blue above a checklist
 downloads:
   - label: Get for iPhone & iPad
     url: https://apps.apple.com/us/app/review-todo-list-planner/id6755032328
@@ -36,10 +36,13 @@ videos:
   - { id: gbmOIh6oaf8, label: review³ for iOS }
   - { id: ETlvqrH0Fck, label: review³ for Mac }
 screenshots:
-  - { file: 1.webp, alt: Daily agenda with reminders and calendar events }
-  - { file: 2.webp, alt: Creating a task with natural language }
-  - { file: 3.webp, alt: Rescheduling a task by dragging it to another day }
-  - { file: 4.webp, alt: Monthly overview with busy days highlighted }
+  - { file: review-your-week.webp, alt: A weekly agenda with reminders and calendar events }
+  - { file: apple-reminders-and-calendar.webp, alt: Weekly agenda continued with Apple Reminders and Calendar integration }
+  - { file: create-tasks.webp, alt: Creating a grocery reminder with a natural-language date and a Markdown checklist }
+  - { file: search.webp, alt: Searching the agenda and filtering results by tag }
+  - { file: widgets.webp, alt: Upcoming tasks and events in iPhone Lock Screen and Home Screen widgets }
+  - { file: drag-and-drop.webp, alt: Rescheduling tasks with drag and drop and the time bar }
+  - { file: month-overview.webp, alt: Upcoming tasks and events grouped by month }
 ---
 
 ## Plan your week around your calendar
