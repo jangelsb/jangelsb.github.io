@@ -42,3 +42,13 @@ Drag along the left edge to find a book, then slide right to choose a chapter an
 Bookmarks work like the ones in a printed Bible. Swipe between them and each one automatically moves with you as you read. Your bookmarks sync privately through iCloud, so you can pick up where you left off on your iPhone, iPad or Apple Watch.
 
 Thank you for supporting my family and the future development of my apps. Enjoy, and God bless!
+
+<details markdown="1">
+<summary>Keyboard shortcuts</summary>
+
+* ↑ / ↓ to navigate pages
+* ← / →  to navigate bookmarks
+* ⌘F to open book navigator
+* ⌘K to toggle minimal mode
+
+</details>
