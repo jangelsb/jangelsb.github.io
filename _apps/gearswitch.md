@@ -15,7 +15,7 @@ trial_days: 15
 price: "$5"
 subscription: false
 featured: true
-featured_note: "NEW: Switch apps or restore a saved window layout, right where your cursor is."
+featured_note: "NEW: A brand new Mac app that lets you switch apps or restore window layouts, right where your cursor is."
 downloads:
   - label: Try free for 15 days
     url: https://jangelsb.gumroad.com/l/agunun
@@ -31,7 +31,7 @@ videos:
 
 ## Hold, move, release
 
-Hold the right mouse button to open a circular menu under your cursor. Move the pointer over an app or a window preset, then release to select it. You can do it all with one hand.
+Hold the right mouse button to open a radial menu under your cursor. Move the pointer over an app or a window preset, then release to select it. Boom, done. You can do it all with one hand.
 
 ## Save a layout for each display
 
