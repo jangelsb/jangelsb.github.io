@@ -1,5 +1,6 @@
 ---
 title: GearSwitch
+permalink: /gearswitch/
 unlisted: false
 search_title: Switch apps and restore window layouts on Mac
 seo:
