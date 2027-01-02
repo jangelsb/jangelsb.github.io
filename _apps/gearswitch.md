@@ -24,6 +24,9 @@ downloads:
 links:
   - label: Change log
     url: https://sparkle.hovermenu.jangelsb.dev/changelog.html
+playlist: https://www.youtube.com/playlist?list=PLIDdVV1rz4JA
+videos:
+  - { id: mHfl6dErPc4, label: Say hello to GearSwitch }
 ---
 
 ## Hold, move, release

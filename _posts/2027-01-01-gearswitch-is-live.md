@@ -29,4 +29,4 @@ GearSwitch is available for Mac with a [free 15-day trial](https://jangelsb.gumr
 
 Thanks for giving it a try. I hope you enjoy & God bless!
 
-- Josh
+Josh
