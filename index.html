@@ -1,8 +1,8 @@
 ---
 layout: default
 title: Apps for iPhone, iPad, Mac and the web
-intro_heading: hi, i'm josh.
-intro: i'm just a guy that loves God and loves to build things - "whatever you do, work at it with all your heart"
+intro_heading: hi, i'm josh
+intro: i'm just a guy that loves God and loves to build things\n\n"whatever you do, work at it with all your heart"
 ---
 {% assign apps = site.apps | where_exp: 'app', 'app.unlisted != true' | sort: 'order' %}
 {% assign featured = apps | where: 'featured', true | first %}
