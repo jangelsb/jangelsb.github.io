@@ -30,7 +30,7 @@ downloads:
     url: https://apps.apple.com/us/app/review-todo-list-planner/id6757779990
 # testflight: https://testflight.apple.com/join/7WqDJKum
 privacy: /review3/privacy
-related: [retimer, nextcalc]
+related: [retimer, pocketbible]
 playlist: https://www.youtube.com/playlist?list=PLT51IQDxyTcA
 videos:
   - { id: gbmOIh6oaf8, label: review³ for iOS }

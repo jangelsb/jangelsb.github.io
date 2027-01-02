@@ -10,11 +10,15 @@ email_intro: "Happy New Year! I wanted to give you guys a little update. I am al
 email_cta: "Check out GearSwitch"
 ---
 
-Inspired by my [BTT preset, Mouse Window Menu](https://community.folivora.ai/t/mouse-window-menu-mwm-window-management-via-floating-menu/33055), I built [GearSwitch](/gearswitch.html) because I wished it did a little more. And I use Stage Manager and I want to move windows to the same custom spot realy fast. GearSwitch makes that super easy, you can even do it in a single gesture!
+Inspired by my Better Touch Tool preset, [Mouse Window Menu](https://community.folivora.ai/t/mouse-window-menu-mwm-window-management-via-floating-menu/33055), I started thinking, what if this interaction could do even more? And that little idea grew into [GearSwitch](/gearswitch.html)!
 
-Hold the right mouse button and a circular menu opens under your cursor. Keep holding, move over an app or a window layout, then release to select it. 
+I personally use Stage Manager and I always want to move windows in unique spots for variious reasons: I am sharing my screen and needs notes, I like to show recent apps, I want to see my widgets, I need to make room for presistent notifications, etc. GearSwitch makes this super easy, you can even do it in a single gesture!
 
-Say you like keeping your notes in a narrow window beside your browser. Set the notes window up once and save its position. Next time it’s in the way, hold right-click over the window and choose your saved layout to put it back. GearSwitch remembers layouts separately for each display, so your MacBook screen and your desk monitor can each have their own presets.
+Hold the right mouse button and a circular menu pops up under your cursor. Keep holding, move over an app or a window layout, then release to select it. 
+
+Hold. Drag. Release.
+
+Say you like keeping your notes in a narrow window beside your browser. Set the notes window up once and save its position. Next time you want an app in that location, hold right-click over the window and choose your saved layout, boom. GearSwitch remembers layouts separately for each display, so your MacBook screen and your desk monitor can each have their own presets.
 
 {% if page.youtube_id %}
 ## See it in action

@@ -15,7 +15,7 @@ downloads:
   - label: Try free for 30 days
     url: https://jangelsb.gumroad.com/l/liknbj
 privacy: /mds/privacy
-related: [review3]
+related: [review3, gearswitch]
 links:
   - label: Change log
     url: https://sparkle.mds.jangelsb.dev/changelog.html
@@ -29,7 +29,7 @@ videos:
 ## How to share a Magic Keyboard between two Macs
 {: #one-desk-two-macs}
 
-Install Magic Device Switch on each Mac and add your keyboard to both. When you connect your MacBook to power or a monitor, tap the spacebar a few times to wake the other Mac.
+Install Magic Device Switch on each Mac and add your keyboard to both. When you connect your MacBook to power or a monitor, tap the spacebar a few times to wake the other Mac. Then boom, it will automatically move over. 
 
 ## Can I share a Magic Trackpad between Macs too?
 
@@ -41,9 +41,9 @@ The newly docked Mac asks nearby undocked Macs to release your devices over Blue
 
 ## Troubleshooting
 
-Keep both Macs nearby. As of version 2.0, sleeping alone won't unpair your devices. They disconnect when another Mac requests them or you manually unpair them.
+Keep both Macs nearby. As of version 2.0, sleeping alone won't unpair your devices. The devices only disconnect when another Mac requests them or you manually unpair them.
 
-If a device stays disconnected for two minutes, it leaves discovery mode. Turn it off and back on without pressing any keys, then close and reopen the MacBook lid to try again.
+If a device stays disconnected for two minutes, it leaves discovery mode. Turn it off and back on without pressing any keys, then close and reopen the MacBook lid to try again (because of the monitor change trigger).
 
 ## Trial and license
 {: #trial--license}
