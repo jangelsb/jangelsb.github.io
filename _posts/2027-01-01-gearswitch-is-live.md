@@ -10,7 +10,7 @@ email_intro: "Happy New Year! I wanted to give you guys a little update. I am al
 email_cta: "Check out GearSwitch"
 ---
 
-Inspired by my BTT preset, [Mouse Window Menu](https://community.folivora.ai/t/mouse-window-menu-mwm-window-management-via-floating-menu/33055), I built [GearSwitch](/gearswitch.html) because I wished it did a little more. And I use Stage Manager and I want to move windows to the same custom spot realy fast. GearSwitch makes that super easy, you can even do it in a single gesture!
+Inspired by my [BTT preset, Mouse Window Menu](https://community.folivora.ai/t/mouse-window-menu-mwm-window-management-via-floating-menu/33055), I built [GearSwitch](/gearswitch.html) because I wished it did a little more. And I use Stage Manager and I want to move windows to the same custom spot realy fast. GearSwitch makes that super easy, you can even do it in a single gesture!
 
 Hold the right mouse button and a circular menu opens under your cursor. Keep holding, move over an app or a window layout, then release to select it. 
 
@@ -21,7 +21,6 @@ Say you like keeping your notes in a narrow window beside your browser. Set the 
 
 {% include youtube.html id=page.youtube_id title="GearSwitch for Mac demo" %}
 
-[Watch the GearSwitch demo on YouTube](https://www.youtube.com/watch?v={{ page.youtube_id }})
 {% endif %}
 
 GearSwitch is available for Mac with a [free 15-day trial](https://jangelsb.gumroad.com/l/agunun). If it fits the way you work, [get a license for $5](https://jangelsb.gumroad.com/l/izjzikg).

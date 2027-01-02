@@ -18,7 +18,7 @@ order: 7
 #     url: https://apps.apple.com/us/app/id6809084406
 privacy: /pocketbible/privacy
 related: [review3, retimer, nextcalc]
-maker_note: The Bible is beautiful, and I wanted a Bible app that felt just as thoughtfully designed.
+maker_note: The Bible is beautiful, and I wanted a Bible app that felt the same.
 screenshots:
   - { file: book-swipe.webp, alt: Finding a book with the left-edge gesture on iPhone }
   - { file: verse.webp, alt: Reading a single verse with the words of Christ in red }

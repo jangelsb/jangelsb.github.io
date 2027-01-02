@@ -17,7 +17,7 @@ subscription: false
 order: 1
 featured: true
 featured_note: Your life at a glance. Plan your day with Apple Reminders and calendar events in one place.
-maker_note: I wanted to see what I had to do alongside what was already on my calendar. I built review³ around the reminders I already use.
+maker_note: I love Things and Sorted³ but wished they worked with Apple Reminders, thus review³ was born.
 workflow:
   example: Get groceries tomorrow at 9am
   detail: Type a reminder the way you’d say it. review³ highlights the date as you type.
