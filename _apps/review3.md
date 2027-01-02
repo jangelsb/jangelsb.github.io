@@ -33,7 +33,7 @@ privacy: /review3/privacy
 related: [retimer, pocketbible]
 playlist: https://www.youtube.com/playlist?list=PLT51IQDxyTcA
 videos:
-  - { id: gbmOIh6oaf8, label: review³ for iOS }
+  # - { id: gbmOIh6oaf8, label: review³ for iOS }
   - { id: ETlvqrH0Fck, label: review³ for Mac }
 screenshots:
   - { file: review-your-week.webp, alt: A weekly agenda with reminders and calendar events }
