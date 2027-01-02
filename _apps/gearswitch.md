@@ -15,7 +15,7 @@ trial_days: 15
 price: "$5"
 subscription: false
 featured: true
-featured_note: "For Mac: switch apps or restore a saved window layout, right where your cursor is."
+featured_note: "NEW: Switch apps or restore a saved window layout, right where your cursor is."
 downloads:
   - label: Try free for 15 days
     url: https://jangelsb.gumroad.com/l/agunun
