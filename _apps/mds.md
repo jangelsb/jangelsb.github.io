@@ -1,5 +1,6 @@
 ---
 title: Magic Device Switch
+permalink: /mds/
 search_title: Share a Magic Keyboard or Magic Trackpad between Macs
 seo:
   name: Magic Device Switch
