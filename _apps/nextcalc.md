@@ -11,7 +11,7 @@ accent: "#ff9f46"
 price: "Free"
 subscription: false
 price_detail: "Free · Optional tips"
-order: 3
+order: 6
 downloads:
   - label: View on the App Store
     url: https://apps.apple.com/us/app/next-calc/id1470313161

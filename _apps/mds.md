@@ -11,7 +11,7 @@ accent: "#7fc4ff"
 trial_days: 30
 price: "$10"
 subscription: false
-order: 4
+order: 2
 downloads:
   - label: Try free for 30 days
     url: https://jangelsb.gumroad.com/l/liknbj

@@ -11,7 +11,7 @@ accent: "#e8d6b8"
 price: "$1.99"
 price_detail: "Coming soon to the App Store · $1.99"
 subscription: false
-order: 7
+order: 4
 # At launch, remove price_detail and uncomment the download.
 # downloads:
 #   - label: View on the App Store

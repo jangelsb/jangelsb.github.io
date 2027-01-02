@@ -9,7 +9,7 @@ description: Switch apps or restore a saved window layout with one right-click g
 platforms: [Mac]
 image: /assets/apps/gearswitch/icon.png
 accent: "#68BCFF"
-order: 5
+order: 3
 related: [mds, review3]
 trial_days: 15
 price: "$5"

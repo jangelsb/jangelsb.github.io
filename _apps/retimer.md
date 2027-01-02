@@ -10,7 +10,7 @@ platforms: [iPhone, iPad]
 accent: "#92a8f8"
 price: "$1.99"
 subscription: false
-order: 2
+order: 5
 downloads:
   - label: View on the App Store
     url: https://apps.apple.com/us/app/re-timer-a-modern-timer/id1665280809
