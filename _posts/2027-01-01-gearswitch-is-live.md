@@ -12,9 +12,14 @@ email_cta: "Check out GearSwitch"
 
 Inspired by my Better Touch Tool preset, [Mouse Window Menu](https://community.folivora.ai/t/mouse-window-menu-mwm-window-management-via-floating-menu/33055), I started thinking, what if this interaction could do even more? And that little idea grew into [GearSwitch](/gearswitch.html)!
 
-I personally use Stage Manager and I always want to move windows in unique spots for variious reasons: I am sharing my screen and need notes, I want to see my recent apps, I want to see my widgets, I need to make room for presistent notifications, etc. GearSwitch makes this super easy, you can even do it in a single gesture!
+I personally use Stage Manager and I always want to move windows in unique spots for variious reasons: I am sharing my screen and need notes, I want to see my recent apps, I want to see my widgets, etc. 
 
-Set your window up where you want it. Open GearSwitch and save the layout: hold the right-click and drag to the save layout action. Next time you want a window in that spot, open GearSwitch and select the preset. Boom.  
+GearSwitch makes this super easy:
+
+- Set your window up where you want it. 
+- Open GearSwitch and save the layout: hold the right-click and drag to the save layout action. 
+- Next time you want a window in that spot, open GearSwitch and select the preset. 
+- Boom, done.
 
 Pro tip: GearSwitch remembers layouts separately for each display, so your MacBook screen and your external monitor each have their own presets.
 
